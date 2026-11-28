@@ -960,6 +960,66 @@
     "unlock_info": null
   },
   {
+    "blueprint_id": "f784e808-1962-4751-9abb-a0d681e6a618",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/electron/bp_craft_lbco_rifle_energy_01_mag.json",
+    "crafting_station": "blueprints/crafting/fpsgear/ammo/electron",
+    "ingredients": [
+      {
+        "item_name": "Hephaestanite",
+        "item_record_name": "ResourceType.Hephaestanite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Gold",
+        "item_record_name": "ResourceType.Gold",
+        "min_quality": 0,
+        "quantity_required": 0.01,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/electron/bp_craft_lbco_rifle_energy_01_mag.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "62c5b91c-fd3e-4a9b-8ee6-a35e59cf82c3",
+      "item_id": "62c5b91c-fd3e-4a9b-8ee6-a35e59cf82c3",
+      "item_name": "Lbco Rifle Energy 01 Mag",
+      "item_record_name": "EntityClassDefinition.lbco_rifle_energy_01_mag",
+      "source_path": "libs/foundry/records/entities/scitem/weapons/magazines/lbco_rifle_energy_01_mag.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/weapons/magazines/lbco_rifle_energy_01_mag.json",
+    "source_id": "f784e808-1962-4751-9abb-a0d681e6a618",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/electron/bp_craft_lbco_rifle_energy_01_mag.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 10.0,
+        "ingredients": [
+          {
+            "item_name": "Hephaestanite",
+            "item_record_name": "ResourceType.Hephaestanite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Gold",
+            "item_record_name": "ResourceType.Gold",
+            "min_quality": 0,
+            "quantity_required": 0.01,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": null
+      }
+    ],
+    "unlock_info": null
+  },
+  {
     "blueprint_id": "d1da140e-b7ee-46ba-b76a-f5dd33c0348c",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/electron/bp_craft_lbco_sniper_energy_01_mag.json",
@@ -14638,6 +14698,68 @@
           {
             "item_name": "Titanium",
             "item_record_name": "ResourceType.Titanium",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "62646684-53f5-4ef3-95f8-2022da314aaf",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/combat/heavy/bp_craft_qrt_utility_heavy_backpack_01_05_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/combat/heavy",
+    "ingredients": [
+      {
+        "item_name": "Ouratite",
+        "item_record_name": "ResourceType.Ouratite",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/combat/heavy/bp_craft_qrt_utility_heavy_backpack_01_05_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "49b78c3e-5645-4155-a614-d9d628e2bbdf",
+      "item_id": "49b78c3e-5645-4155-a614-d9d628e2bbdf",
+      "item_name": "Qrt Utility Heavy Backpack 01 05 01",
+      "item_record_name": "EntityClassDefinition.qrt_utility_heavy_backpack_01_05_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/backpack/qrt_utility_heavy_backpack_01_05_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/backpack/qrt_utility_heavy_backpack_01_05_01.json",
+    "source_id": "62646684-53f5-4ef3-95f8-2022da314aaf",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/combat/heavy/bp_craft_qrt_utility_heavy_backpack_01_05_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 105.0,
+        "ingredients": [
+          {
+            "item_name": "Ouratite",
+            "item_record_name": "ResourceType.Ouratite",
             "min_quality": 0,
             "quantity_required": 0.06,
             "slot_name": "ASPECTS"
@@ -42226,6 +42348,96 @@
     }
   },
   {
+    "blueprint_id": "41f5d2b5-3bbe-42d7-bce6-6c5a4662e51f",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_arms_01_03_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Titanium",
+        "item_record_name": "ResourceType.Titanium",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_arms_01_03_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "4349df6e-8a6a-4419-9ce7-9cc311d111e7",
+      "item_id": "4349df6e-8a6a-4419-9ce7-9cc311d111e7",
+      "item_name": "Omc Utility Heavy Arms 01 03 01",
+      "item_record_name": "EntityClassDefinition.omc_utility_heavy_arms_01_03_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/arms/omc_utility_heavy_arms_01_03_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/arms/omc_utility_heavy_arms_01_03_01.json",
+    "source_id": "41f5d2b5-3bbe-42d7-bce6-6c5a4662e51f",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_arms_01_03_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Titanium",
+            "item_record_name": "ResourceType.Titanium",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
     "blueprint_id": "d4bcbab1-b2e8-432d-9427-9a471eef2aa9",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_01_01.json",
@@ -42627,6 +42839,96 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/core/omc_utility_heavy_core_01_02_01.json",
     "source_id": "e9be9b16-d83b-487e-8ef6-89347734af33",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_02_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.07,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Titanium",
+            "item_record_name": "ResourceType.Titanium",
+            "min_quality": 500,
+            "quantity_required": 0.07,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "b356eedd-43f0-4c0e-9797-2a864da94735",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_03_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.07,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Titanium",
+        "item_record_name": "ResourceType.Titanium",
+        "min_quality": 500,
+        "quantity_required": 0.07,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_03_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "3be51fb7-31c5-49cc-80ca-f92d161c1e5c",
+      "item_id": "3be51fb7-31c5-49cc-80ca-f92d161c1e5c",
+      "item_name": "Omc Utility Heavy Core 01 03 01",
+      "item_record_name": "EntityClassDefinition.omc_utility_heavy_core_01_03_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/core/omc_utility_heavy_core_01_03_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/core/omc_utility_heavy_core_01_03_01.json",
+    "source_id": "b356eedd-43f0-4c0e-9797-2a864da94735",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_03_01.json",
     "tiers": [
       {
         "craft_time_seconds": 90.0,
@@ -43126,6 +43428,96 @@
     }
   },
   {
+    "blueprint_id": "d5737fc2-fd2e-42d4-8246-76bc624c390e",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_helmet_01_03_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.05,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.01,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Titanium",
+        "item_record_name": "ResourceType.Titanium",
+        "min_quality": 0,
+        "quantity_required": 0.05,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_helmet_01_03_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "571f0880-7b33-48f0-a860-4aee78b73e28",
+      "item_id": "571f0880-7b33-48f0-a860-4aee78b73e28",
+      "item_name": "Omc Utility Heavy Helmet 01 03 01",
+      "item_record_name": "EntityClassDefinition.omc_utility_heavy_helmet_01_03_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/heavy/omc_utility_heavy_helmet_01_03_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/heavy/omc_utility_heavy_helmet_01_03_01.json",
+    "source_id": "d5737fc2-fd2e-42d4-8246-76bc624c390e",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_helmet_01_03_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.05,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.01,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Titanium",
+            "item_record_name": "ResourceType.Titanium",
+            "min_quality": 0,
+            "quantity_required": 0.05,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
     "blueprint_id": "42af157a-aa29-4784-88f6-374984d4c4cd",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_01_01.json",
@@ -43527,6 +43919,96 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/omc_utility_heavy_legs_01_02_01.json",
     "source_id": "4e5d5e15-0b7e-49cd-a01c-fd54d239f984",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_02_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Titanium",
+            "item_record_name": "ResourceType.Titanium",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "98ef4a00-9d0b-4504-8246-178440327138",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_03_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Titanium",
+        "item_record_name": "ResourceType.Titanium",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_03_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "ab3f1e07-fa55-4db2-96d6-7db0083b9e67",
+      "item_id": "ab3f1e07-fa55-4db2-96d6-7db0083b9e67",
+      "item_name": "Omc Utility Heavy Legs 01 03 01",
+      "item_record_name": "EntityClassDefinition.omc_utility_heavy_legs_01_03_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/omc_utility_heavy_legs_01_03_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/omc_utility_heavy_legs_01_03_01.json",
+    "source_id": "98ef4a00-9d0b-4504-8246-178440327138",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_03_01.json",
     "tiers": [
       {
         "craft_time_seconds": 90.0,
@@ -44116,6 +44598,96 @@
     }
   },
   {
+    "blueprint_id": "b33bdfb5-6d25-4a7a-86f6-fdf6da4362bb",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_arms_01_04_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Savrilium",
+        "item_record_name": "ResourceType.Savrilium",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_arms_01_04_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "bad0bae6-013e-4528-9088-58f62ff57645",
+      "item_id": "bad0bae6-013e-4528-9088-58f62ff57645",
+      "item_name": "Qrt Utility Heavy Arms 01 04 01",
+      "item_record_name": "EntityClassDefinition.qrt_utility_heavy_arms_01_04_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/arms/qrt_utility_heavy_arms_01_04_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/arms/qrt_utility_heavy_arms_01_04_01.json",
+    "source_id": "b33bdfb5-6d25-4a7a-86f6-fdf6da4362bb",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_arms_01_04_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 270.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Savrilium",
+            "item_record_name": "ResourceType.Savrilium",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
     "blueprint_id": "82cb5508-47ad-4cdc-8e8d-1af302c7a3c7",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_01_01.json",
@@ -44656,6 +45228,96 @@
     }
   },
   {
+    "blueprint_id": "f43fcac4-3bb2-4cb4-bd01-2768b585209d",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_04_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.07,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Savrilium",
+        "item_record_name": "ResourceType.Savrilium",
+        "min_quality": 0,
+        "quantity_required": 0.07,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_04_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "23195726-303a-436b-a3e6-55e6b82f7419",
+      "item_id": "23195726-303a-436b-a3e6-55e6b82f7419",
+      "item_name": "Qrt Utility Heavy Core 01 04 01",
+      "item_record_name": "EntityClassDefinition.qrt_utility_heavy_core_01_04_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/core/qrt_utility_heavy_core_01_04_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/core/qrt_utility_heavy_core_01_04_01.json",
+    "source_id": "f43fcac4-3bb2-4cb4-bd01-2768b585209d",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_04_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 270.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.07,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Savrilium",
+            "item_record_name": "ResourceType.Savrilium",
+            "min_quality": 0,
+            "quantity_required": 0.07,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
     "blueprint_id": "947f8d7f-9101-48e4-b5c4-95bda222c03c",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_01_01.json",
@@ -45057,6 +45719,96 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/heavy/qrt_utility_heavy_helmet_01_01_17.json",
     "source_id": "75a5706c-6760-4601-ac90-252eaedeb20d",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_01_17.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 270.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.05,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.01,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Savrilium",
+            "item_record_name": "ResourceType.Savrilium",
+            "min_quality": 0,
+            "quantity_required": 0.05,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "4454b4bc-fc57-4421-a689-cd4ac8599649",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_04_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.05,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.01,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Savrilium",
+        "item_record_name": "ResourceType.Savrilium",
+        "min_quality": 0,
+        "quantity_required": 0.05,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_04_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "730c213b-ce3b-4286-a9fc-08cc10c6d8ad",
+      "item_id": "730c213b-ce3b-4286-a9fc-08cc10c6d8ad",
+      "item_name": "Qrt Utility Heavy Helmet 01 04 01",
+      "item_record_name": "EntityClassDefinition.qrt_utility_heavy_helmet_01_04_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/heavy/qrt_utility_heavy_helmet_01_04_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/heavy/qrt_utility_heavy_helmet_01_04_01.json",
+    "source_id": "4454b4bc-fc57-4421-a689-cd4ac8599649",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_04_01.json",
     "tiers": [
       {
         "craft_time_seconds": 270.0,
@@ -45597,6 +46349,96 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/qrt_utility_heavy_legs_01_01_17.json",
     "source_id": "2d5c93b6-edb6-4203-a8b4-5fdff0bf19eb",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_01_17.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 270.0,
+        "ingredients": [
+          {
+            "item_name": "Laranite",
+            "item_record_name": "ResourceType.Laranite",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Aslarite",
+            "item_record_name": "ResourceType.Aslarite",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Savrilium",
+            "item_record_name": "ResourceType.Savrilium",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "61666d7d-06ca-48d2-8dbd-9e245cc129a3",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_04_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/engineer/heavy",
+    "ingredients": [
+      {
+        "item_name": "Laranite",
+        "item_record_name": "ResourceType.Laranite",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Aslarite",
+        "item_record_name": "ResourceType.Aslarite",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Savrilium",
+        "item_record_name": "ResourceType.Savrilium",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_04_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "e0c7ae94-0428-4236-90da-3e9900e7d4d9",
+      "item_id": "e0c7ae94-0428-4236-90da-3e9900e7d4d9",
+      "item_name": "Qrt Utility Heavy Legs 01 04 01",
+      "item_record_name": "EntityClassDefinition.qrt_utility_heavy_legs_01_04_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/qrt_utility_heavy_legs_01_04_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/heavy/legs/qrt_utility_heavy_legs_01_04_01.json",
+    "source_id": "61666d7d-06ca-48d2-8dbd-9e245cc129a3",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_04_01.json",
     "tiers": [
       {
         "craft_time_seconds": 270.0,
@@ -54598,6 +55440,68 @@
     }
   },
   {
+    "blueprint_id": "e6234718-dfc7-45c5-968e-c8dd1b390caa",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_01_03_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/flightsuit",
+    "ingredients": [
+      {
+        "item_name": "Silicon",
+        "item_record_name": "ResourceType.Silicon",
+        "min_quality": 0,
+        "quantity_required": 0.06,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_01_03_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "a147bd26-7e93-410f-95f4-166da8d79a9c",
+      "item_id": "a147bd26-7e93-410f-95f4-166da8d79a9c",
+      "item_name": "Vgl Flightsuit 01 03 01",
+      "item_record_name": "EntityClassDefinition.vgl_flightsuit_01_03_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/undersuit/vgl_flightsuit_01_03_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/undersuit/vgl_flightsuit_01_03_01.json",
+    "source_id": "e6234718-dfc7-45c5-968e-c8dd1b390caa",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_01_03_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Silicon",
+            "item_record_name": "ResourceType.Silicon",
+            "min_quality": 0,
+            "quantity_required": 0.06,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
     "blueprint_id": "ffaa61a2-1c00-4f0a-a855-a06855f9ce6b",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_02_01.json",
@@ -55121,6 +56025,68 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/undersuit/vgl_flightsuit_helmet_01_10_01.json",
     "source_id": "73ea6995-568d-4bbe-82ce-a981cb20798b",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_10_01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 90.0,
+        "ingredients": [
+          {
+            "item_name": "Silicon",
+            "item_record_name": "ResourceType.Silicon",
+            "min_quality": 0,
+            "quantity_required": 0.03,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      }
+    ],
+    "unlock_info": {
+      "prerequisites": [
+        {
+          "research": {
+            "_Type_": "CraftingResearch",
+            "researchCosts": null,
+            "unlockRequirements": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "blueprint_id": "018a29dc-d128-4697-b181-a885c60ee29c",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_11_01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/armour/flightsuit",
+    "ingredients": [
+      {
+        "item_name": "Silicon",
+        "item_record_name": "ResourceType.Silicon",
+        "min_quality": 0,
+        "quantity_required": 0.03,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_11_01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "e71b77f0-156a-4f8f-9d32-4a026faf90f2",
+      "item_id": "e71b77f0-156a-4f8f-9d32-4a026faf90f2",
+      "item_name": "Vgl Flightsuit Helmet 01 11 01",
+      "item_record_name": "EntityClassDefinition.vgl_flightsuit_helmet_01_11_01",
+      "source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/undersuit/vgl_flightsuit_helmet_01_11_01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/characters/human/starwear/helmet/undersuit/vgl_flightsuit_helmet_01_11_01.json",
+    "source_id": "018a29dc-d128-4697-b181-a885c60ee29c",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_11_01.json",
     "tiers": [
       {
         "craft_time_seconds": 90.0,
@@ -84088,6 +85054,66 @@
           {
             "item_name": "Beryl",
             "item_record_name": "ResourceType.Beryl",
+            "min_quality": 0,
+            "quantity_required": 0.02,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": null
+      }
+    ],
+    "unlock_info": null
+  },
+  {
+    "blueprint_id": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_lbco_rifle_energy_01_mr01.json",
+    "crafting_station": "blueprints/crafting/fpsgear/weapons/rifle",
+    "ingredients": [
+      {
+        "item_name": "Corundum",
+        "item_record_name": "ResourceType.Corundum",
+        "min_quality": 0,
+        "quantity_required": 0.04,
+        "slot_name": "ASPECTS"
+      },
+      {
+        "item_name": "Copper",
+        "item_record_name": "ResourceType.Copper",
+        "min_quality": 0,
+        "quantity_required": 0.02,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_lbco_rifle_energy_01_mr01.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+      "item_id": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+      "item_name": "Lbco Rifle Energy 01 Mr01",
+      "item_record_name": "EntityClassDefinition.lbco_rifle_energy_01_mr01",
+      "source_path": "libs/foundry/records/entities/scitem/weapons/fps_weapons/lbco_rifle_energy_01_mr01.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/weapons/fps_weapons/lbco_rifle_energy_01_mr01.json",
+    "source_id": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_lbco_rifle_energy_01_mr01.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 150.0,
+        "ingredients": [
+          {
+            "item_name": "Corundum",
+            "item_record_name": "ResourceType.Corundum",
+            "min_quality": 0,
+            "quantity_required": 0.04,
+            "slot_name": "ASPECTS"
+          },
+          {
+            "item_name": "Copper",
+            "item_record_name": "ResourceType.Copper",
             "min_quality": 0,
             "quantity_required": 0.02,
             "slot_name": "ASPECTS"
@@ -115441,14 +116467,14 @@
     "name": "@LOC_PLACEHOLDER",
     "record_type": "CraftingBlueprintRecord",
     "result_item": {
-      "item_class_id": "6fc982c0-2747-42b7-a628-7c76ecedf732",
-      "item_id": "6fc982c0-2747-42b7-a628-7c76ecedf732",
-      "item_name": "Shld Orig S04 890 J Scitem",
-      "item_record_name": "EntityClassDefinition.SHLD_ORIG_S04_890J_SCItem",
-      "source_path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_orig_s04_890j_scitem.json"
+      "item_class_id": "d9870a05-1a66-4a9a-bec6-30eb67e3a3ce",
+      "item_id": "d9870a05-1a66-4a9a-bec6-30eb67e3a3ce",
+      "item_name": "Shld Rsi S04 Polaris Scitem",
+      "item_record_name": "EntityClassDefinition.SHLD_RSI_S04_Polaris_SCItem",
+      "source_path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_rsi_s04_polaris_scitem.json"
     },
     "result_item_class": "EntityClassDefinition",
-    "result_item_source_path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_orig_s04_890j_scitem.json",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_rsi_s04_polaris_scitem.json",
     "source_id": "bb511044-6590-4e19-b077-a347cad104fa",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/shield/bp_craft_shld_rsi_s04_polaris_scitem.json",
     "tiers": [
@@ -121145,6 +122171,52 @@
     "unlock_info": null
   },
   {
+    "blueprint_id": "04fa9b45-45a6-4dae-a21d-7a865053fccc",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s1_mr02.json",
+    "crafting_station": "blueprints/crafting/vehiclegear/weapons/laser/cannon",
+    "ingredients": [
+      {
+        "item_name": "Agricium",
+        "item_record_name": "ResourceType.Agricium",
+        "min_quality": 1,
+        "quantity_required": 0.36,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s1_mr02.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "36db47ca-d33b-484e-a2cc-fdf51b7bd549",
+      "item_id": "36db47ca-d33b-484e-a2cc-fdf51b7bd549",
+      "item_name": "Behr Laser Cannon S1 Mr02",
+      "item_record_name": "EntityClassDefinition.BEHR_LaserCannon_S1_mr02",
+      "source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s1_mr02.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s1_mr02.json",
+    "source_id": "04fa9b45-45a6-4dae-a21d-7a865053fccc",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s1_mr02.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 540.0,
+        "ingredients": [
+          {
+            "item_name": "Agricium",
+            "item_record_name": "ResourceType.Agricium",
+            "min_quality": 1,
+            "quantity_required": 0.36,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": null
+      }
+    ],
+    "unlock_info": null
+  },
+  {
     "blueprint_id": "6cf912b7-6aa4-4be8-81de-58bc03ba67a6",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2.json",
@@ -121191,6 +122263,52 @@
     "unlock_info": null
   },
   {
+    "blueprint_id": "4394e0c5-8ffc-47aa-be0c-062f3213aa89",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2_mr02.json",
+    "crafting_station": "blueprints/crafting/vehiclegear/weapons/laser/cannon",
+    "ingredients": [
+      {
+        "item_name": "Agricium",
+        "item_record_name": "ResourceType.Agricium",
+        "min_quality": 1,
+        "quantity_required": 0.64,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2_mr02.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "b0ff21c6-312f-4196-88fb-c24d883ca003",
+      "item_id": "b0ff21c6-312f-4196-88fb-c24d883ca003",
+      "item_name": "Behr Laser Cannon S2 Mr02",
+      "item_record_name": "EntityClassDefinition.BEHR_LaserCannon_S2_mr02",
+      "source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s2_mr02.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s2_mr02.json",
+    "source_id": "4394e0c5-8ffc-47aa-be0c-062f3213aa89",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2_mr02.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 960.0,
+        "ingredients": [
+          {
+            "item_name": "Agricium",
+            "item_record_name": "ResourceType.Agricium",
+            "min_quality": 1,
+            "quantity_required": 0.64,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": null
+      }
+    ],
+    "unlock_info": null
+  },
+  {
     "blueprint_id": "9fe902be-8b39-4d71-9017-e2fed7b0604c",
     "blueprint_name": "@LOC_PLACEHOLDER",
     "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3.json",
@@ -121218,6 +122336,52 @@
     "result_item_source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s3.json",
     "source_id": "9fe902be-8b39-4d71-9017-e2fed7b0604c",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3.json",
+    "tiers": [
+      {
+        "craft_time_seconds": 1680.0,
+        "ingredients": [
+          {
+            "item_name": "Agricium",
+            "item_record_name": "ResourceType.Agricium",
+            "min_quality": 1,
+            "quantity_required": 1.16,
+            "slot_name": "ASPECTS"
+          }
+        ],
+        "tier_index": 0,
+        "unlock_info": null
+      }
+    ],
+    "unlock_info": null
+  },
+  {
+    "blueprint_id": "06e3f3bc-a75b-4d12-8dd6-fadc0184b88e",
+    "blueprint_name": "@LOC_PLACEHOLDER",
+    "blueprint_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3_mr02.json",
+    "crafting_station": "blueprints/crafting/vehiclegear/weapons/laser/cannon",
+    "ingredients": [
+      {
+        "item_name": "Agricium",
+        "item_record_name": "ResourceType.Agricium",
+        "min_quality": 1,
+        "quantity_required": 1.16,
+        "slot_name": "ASPECTS"
+      }
+    ],
+    "internal_record_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3_mr02.json",
+    "name": "@LOC_PLACEHOLDER",
+    "record_type": "CraftingBlueprintRecord",
+    "result_item": {
+      "item_class_id": "9fd5d7b0-0a54-40b5-a36e-dca802cd3aaa",
+      "item_id": "9fd5d7b0-0a54-40b5-a36e-dca802cd3aaa",
+      "item_name": "Behr Laser Cannon S3 Mr02",
+      "item_record_name": "EntityClassDefinition.BEHR_LaserCannon_S3_mr02",
+      "source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s3_mr02.json"
+    },
+    "result_item_class": "EntityClassDefinition",
+    "result_item_source_path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s3_mr02.json",
+    "source_id": "06e3f3bc-a75b-4d12-8dd6-fadc0184b88e",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3_mr02.json",
     "tiers": [
       {
         "craft_time_seconds": 1680.0,

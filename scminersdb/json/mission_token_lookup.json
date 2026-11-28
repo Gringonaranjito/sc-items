@@ -2243,6 +2243,234 @@
     ]
   },
   {
+    "token": "@Intersec_3Way_Desc_Hard_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_3Way_Desc_Super_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_3Way_Desc_VeryHard_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_BlueCryo_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec ResourceGathering"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec resourcegathering.json"
+    ]
+  },
+  {
+    "token": "@Intersec_BoardShip_ShatteredBlade_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec BoardShip"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ElimAux_ShatteredBlade_Med_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec KillFPS"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_H_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_S_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_VH_Van_Desc_001",
+    "kinds": [
+      "description"
+    ],
+    "best_text": "",
+    "resolution_source": "unresolved",
+    "confidence": "low",
+    "guess_texts": [],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
     "token": "@RedWind_RecoverCargo_Easy_Description",
     "kinds": [
       "description"
@@ -13451,13 +13679,16 @@
     "confidence": "high",
     "guess_texts": [],
     "company_hints": [
-      "Headhunters"
+      "Headhunters",
+      "Intersecdefensesolutions"
     ],
     "mission_ids": [
-      "ContractGenerator.HeadHunters DefendDestructibleEntities"
+      "ContractGenerator.HeadHunters DefendDestructibleEntities",
+      "ContractGenerator.InterSec DefendDestructibleEntities"
     ],
     "source_paths": [
-      "starbreaker/libs/foundry/records/contracts/contractgenerator/thecouncil guild/headhunters/headhunters defenddestructibleentities.json"
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/thecouncil guild/headhunters/headhunters defenddestructibleentities.json",
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json"
     ]
   },
   {
@@ -19722,6 +19953,280 @@
     ],
     "source_paths": [
       "starbreaker/libs/foundry/records/contracts/contractgenerator/academyofsciences guild/rayari inc/rayari recoveritem.json"
+    ]
+  },
+  {
+    "token": "@Intersec_3Way_Title_Hard_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec 3 Way Hard 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec 3 Way Hard 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_3Way_Title_Super_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec 3 Way Super 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec 3 Way Super 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_3Way_Title_VeryHard_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec 3 Way Very Hard 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec 3 Way Very Hard 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_BlueCryo_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Blue Cryo 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Blue Cryo 001",
+      "Inter Sec Resource Gathering Cryopods",
+      "Inter Sec Resource Gathering"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec ResourceGathering"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec resourcegathering.json"
+    ]
+  },
+  {
+    "token": "@Intersec_BoardShip_ShatteredBlade_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Board Ship Shattered Blade 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Board Ship Shattered Blade 001",
+      "Inter Sec Board Ship"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec BoardShip"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ElimAux_ShatteredBlade_Med_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Elim Aux Shattered Blade Med 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Elim Aux Shattered Blade Med 001",
+      "Inter Sec Kill FPS"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.InterSec KillFPS"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack Draw Out Boss H Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack Draw Out Boss H Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack Draw Out Boss S Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack Draw Out Boss S Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack Draw Out Boss VH Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack Draw Out Boss VH Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_H_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack H Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack H Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_S_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack S Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack S Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
+    ]
+  },
+  {
+    "token": "@Intersec_ShipWaveAttack_VH_Van_Title_001",
+    "kinds": [
+      "title"
+    ],
+    "best_text": "Intersec Ship Wave Attack VH Van 001",
+    "resolution_source": "token_guess",
+    "confidence": "medium",
+    "guess_texts": [
+      "Intersec Ship Wave Attack VH Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH 001",
+      "Intersec Ship Wave Attack"
+    ],
+    "company_hints": [
+      "Intersecdefensesolutions"
+    ],
+    "mission_ids": [
+      "ContractGenerator.Intersec ShipWaveAttack"
+    ],
+    "source_paths": [
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec shipwaveattack.json"
     ]
   },
   {
@@ -34008,16 +34513,20 @@
     "guess_texts": [
       "Headhunters Defend Destructible Entites H 001",
       "Headhunters Defend Destructible Entites VE 001",
-      "Head Hunters Defend Destructible Entities"
+      "Head Hunters Defend Destructible Entities",
+      "Inter Sec Defend Destructible Entities"
     ],
     "company_hints": [
-      "Headhunters"
+      "Headhunters",
+      "Intersecdefensesolutions"
     ],
     "mission_ids": [
-      "ContractGenerator.HeadHunters DefendDestructibleEntities"
+      "ContractGenerator.HeadHunters DefendDestructibleEntities",
+      "ContractGenerator.InterSec DefendDestructibleEntities"
     ],
     "source_paths": [
-      "starbreaker/libs/foundry/records/contracts/contractgenerator/thecouncil guild/headhunters/headhunters defenddestructibleentities.json"
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/thecouncil guild/headhunters/headhunters defenddestructibleentities.json",
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json"
     ]
   },
   {

@@ -26727,6 +26727,44 @@
     "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminateboss lawful ugf.json"
   },
   {
+    "title_guess": "Eliminate Specific Lawful",
+    "player_facing_title_token": "",
+    "player_facing_title_guess": "",
+    "player_facing_title_tokens": [],
+    "player_facing_title_guesses": [],
+    "broker_variant_count": 0,
+    "broker_variants": [],
+    "mission_id": "ContractTemplate.EliminateSpecific Lawful",
+    "name": "ContractTemplate.EliminateSpecific Lawful",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "faction_company": "",
+    "difficulty": "",
+    "lawful": true,
+    "rep_reward": 0,
+    "rep_standing_guess": "",
+    "system_guess": "",
+    "location_guess": "",
+    "money_reward": 0,
+    "script_reward": 0,
+    "reward_count": 0,
+    "reward_summary": "",
+    "prereq_summary": "",
+    "match_text": "Eliminate Specific Lawful | ContractTemplate.EliminateSpecific Lawful | ContractTemplate.EliminateSpecific Lawful | File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json | 4af5cfef-8b0c-4c35-b17c-c4c0685e7180 | starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json | starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json | eliminatespecific lawful",
+    "lookup_keys": [
+      "contracttemplate.eliminatespecific lawful",
+      "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
+      "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json",
+      "file://./../../../../../libs/foundry/records/missiontype/pu/bountyhunter.json"
+    ],
+    "source": "scminersdb",
+    "source_id": "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json",
+    "source_file": "eliminatespecific lawful",
+    "mission_source": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json",
+    "reward_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json",
+    "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json"
+  },
+  {
     "title_guess": "Eliminate Specific Lawful UGF",
     "player_facing_title_token": "",
     "player_facing_title_guess": "",
@@ -26763,6 +26801,44 @@
     "mission_source": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful ugf.json",
     "reward_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful ugf.json",
     "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful ugf.json"
+  },
+  {
+    "title_guess": "Eliminate Specific Lawful With QT",
+    "player_facing_title_token": "",
+    "player_facing_title_guess": "",
+    "player_facing_title_tokens": [],
+    "player_facing_title_guesses": [],
+    "broker_variant_count": 0,
+    "broker_variants": [],
+    "mission_id": "ContractTemplate.EliminateSpecific Lawful WithQT",
+    "name": "ContractTemplate.EliminateSpecific Lawful WithQT",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "faction_company": "",
+    "difficulty": "",
+    "lawful": true,
+    "rep_reward": 0,
+    "rep_standing_guess": "",
+    "system_guess": "",
+    "location_guess": "",
+    "money_reward": 0,
+    "script_reward": 0,
+    "reward_count": 0,
+    "reward_summary": "",
+    "prereq_summary": "",
+    "match_text": "Eliminate Specific Lawful With QT | ContractTemplate.EliminateSpecific Lawful WithQT | ContractTemplate.EliminateSpecific Lawful WithQT | File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json | b5e1f4db-b6aa-4683-b807-0d8984a7de89 | starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json | starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json | eliminatespecific lawful withqt",
+    "lookup_keys": [
+      "contracttemplate.eliminatespecific lawful withqt",
+      "b5e1f4db-b6aa-4683-b807-0d8984a7de89",
+      "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json",
+      "file://./../../../../../libs/foundry/records/missiontype/pu/bountyhunter.json"
+    ],
+    "source": "scminersdb",
+    "source_id": "b5e1f4db-b6aa-4683-b807-0d8984a7de89",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json",
+    "source_file": "eliminatespecific lawful withqt",
+    "mission_source": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json",
+    "reward_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json",
+    "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json"
   },
   {
     "title_guess": "PVP Kill Player Bounty",
@@ -55417,6 +55493,114 @@
     "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/imperialsportsfederation guild/wildstarracing generator.json"
   },
   {
+    "title_guess": "Inter Sec Board Ship",
+    "player_facing_title_token": "@Intersec_BoardShip_ShatteredBlade_Title_001",
+    "player_facing_title_guess": "Intersec Board Ship Shattered Blade 001",
+    "player_facing_title_tokens": [
+      "@Intersec_BoardShip_ShatteredBlade_Title_001"
+    ],
+    "player_facing_title_guesses": [
+      "Intersec Board Ship Shattered Blade 001"
+    ],
+    "broker_variant_count": 1,
+    "broker_variants": [
+      {
+        "title_token": "@Intersec_BoardShip_ShatteredBlade_Title_001",
+        "title_guess": "Intersec Board Ship Shattered Blade 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_BoardShip_ShatteredBlade_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "InterSec BoardShip",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_boardship.json"
+      }
+    ],
+    "mission_id": "ContractGenerator.InterSec BoardShip",
+    "name": "ContractGenerator.InterSec BoardShip",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "difficulty": "General",
+    "lawful": null,
+    "rep_reward": 0,
+    "rep_standing_guess": "",
+    "system_guess": "",
+    "location_guess": "",
+    "money_reward": 0,
+    "script_reward": 0,
+    "reward_count": 0,
+    "reward_summary": "",
+    "prereq_summary": "",
+    "match_text": "Intersec Board Ship Shattered Blade 001 | @Intersec BoardShip ShatteredBlade Title 001 | Inter Sec Board Ship | ContractGenerator.InterSec BoardShip | ContractGenerator.InterSec BoardShip | Intersecdefensesolutions | Intersecdefensesolutions | Intersecdefensesolutions | 8d81a125-ef3e-42a2-9c71-99a3d7179421 | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json | intersec boardship",
+    "lookup_keys": [
+      "contractgenerator.intersec boardship",
+      "8d81a125-ef3e-42a2-9c71-99a3d7179421",
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json",
+      "intersecdefensesolutions"
+    ],
+    "source": "scminersdb",
+    "source_id": "8d81a125-ef3e-42a2-9c71-99a3d7179421",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json",
+    "source_file": "intersec boardship",
+    "mission_source": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json",
+    "reward_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json",
+    "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json"
+  },
+  {
+    "title_guess": "Inter Sec Defend Destructible Entities",
+    "player_facing_title_token": "@Headhunters_DefendDestructibleEntites_H_Title_001",
+    "player_facing_title_guess": "Headhunters Defend Destructible Entites H 001",
+    "player_facing_title_tokens": [
+      "@Headhunters_DefendDestructibleEntites_H_Title_001"
+    ],
+    "player_facing_title_guesses": [
+      "Headhunters Defend Destructible Entites H 001"
+    ],
+    "broker_variant_count": 1,
+    "broker_variants": [
+      {
+        "title_token": "@Headhunters_DefendDestructibleEntites_H_Title_001",
+        "title_guess": "Headhunters Defend Destructible Entites H 001",
+        "title_hud_token": "",
+        "description_token": "@Headhunters_DefendDestructibleEntites_H_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "InterSec DefendDestructibleEntities Nyx Hard",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defenddestructibleentities.json"
+      }
+    ],
+    "mission_id": "ContractGenerator.InterSec DefendDestructibleEntities",
+    "name": "ContractGenerator.InterSec DefendDestructibleEntities",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "difficulty": "General",
+    "lawful": null,
+    "rep_reward": 0,
+    "rep_standing_guess": "",
+    "system_guess": "",
+    "location_guess": "",
+    "money_reward": 0,
+    "script_reward": 0,
+    "reward_count": 0,
+    "reward_summary": "",
+    "prereq_summary": "",
+    "match_text": "Headhunters Defend Destructible Entites H 001 | @Headhunters DefendDestructibleEntites H Title 001 | Inter Sec Defend Destructible Entities | ContractGenerator.InterSec DefendDestructibleEntities | ContractGenerator.InterSec DefendDestructibleEntities | Intersecdefensesolutions | Intersecdefensesolutions | Intersecdefensesolutions | 5f632eb9-9f72-4897-935b-93d07303dc97 | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json | intersec defenddestructibleentities",
+    "lookup_keys": [
+      "contractgenerator.intersec defenddestructibleentities",
+      "5f632eb9-9f72-4897-935b-93d07303dc97",
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json",
+      "intersecdefensesolutions"
+    ],
+    "source": "scminersdb",
+    "source_id": "5f632eb9-9f72-4897-935b-93d07303dc97",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json",
+    "source_file": "intersec defenddestructibleentities",
+    "mission_source": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json",
+    "reward_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json",
+    "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json"
+  },
+  {
     "title_guess": "Inter Sec Defend Ship",
     "player_facing_title_token": "",
     "player_facing_title_guess": "Intersec Defend Ship Easy 001",
@@ -55521,6 +55705,60 @@
     "mission_source": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defendship.json",
     "reward_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defendship.json",
     "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defendship.json"
+  },
+  {
+    "title_guess": "Inter Sec Kill FPS",
+    "player_facing_title_token": "@Intersec_ElimAux_ShatteredBlade_Med_Title_001",
+    "player_facing_title_guess": "Intersec Elim Aux Shattered Blade Med 001",
+    "player_facing_title_tokens": [
+      "@Intersec_ElimAux_ShatteredBlade_Med_Title_001"
+    ],
+    "player_facing_title_guesses": [
+      "Intersec Elim Aux Shattered Blade Med 001"
+    ],
+    "broker_variant_count": 1,
+    "broker_variants": [
+      {
+        "title_token": "@Intersec_ElimAux_ShatteredBlade_Med_Title_001",
+        "title_guess": "Intersec Elim Aux Shattered Blade Med 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ElimAux_ShatteredBlade_Med_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec EliminateSpecific Rank1",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_killfps.json"
+      }
+    ],
+    "mission_id": "ContractGenerator.InterSec KillFPS",
+    "name": "ContractGenerator.InterSec KillFPS",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "difficulty": "General",
+    "lawful": null,
+    "rep_reward": 0,
+    "rep_standing_guess": "",
+    "system_guess": "",
+    "location_guess": "",
+    "money_reward": 0,
+    "script_reward": 0,
+    "reward_count": 0,
+    "reward_summary": "",
+    "prereq_summary": "",
+    "match_text": "Intersec Elim Aux Shattered Blade Med 001 | @Intersec ElimAux ShatteredBlade Med Title 001 | Inter Sec Kill FPS | ContractGenerator.InterSec KillFPS | ContractGenerator.InterSec KillFPS | Intersecdefensesolutions | Intersecdefensesolutions | Intersecdefensesolutions | 68de6c2f-155c-4b1e-8190-a538a067acdd | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json | starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json | intersec killfps",
+    "lookup_keys": [
+      "contractgenerator.intersec killfps",
+      "68de6c2f-155c-4b1e-8190-a538a067acdd",
+      "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json",
+      "intersecdefensesolutions"
+    ],
+    "source": "scminersdb",
+    "source_id": "68de6c2f-155c-4b1e-8190-a538a067acdd",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json",
+    "source_file": "intersec killfps",
+    "mission_source": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json",
+    "reward_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json",
+    "prereq_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json"
   },
   {
     "title_guess": "Inter Sec Kill Ship",
@@ -55794,13 +56032,15 @@
     "player_facing_title_guess": "Inter Sec Resource Gathering Cryopods",
     "player_facing_title_tokens": [
       "@InterSec_ResourceGathering_Cryopods_Title",
-      "@InterSec_ResourceGathering_Tech_Title"
+      "@InterSec_ResourceGathering_Tech_Title",
+      "@Intersec_BlueCryo_Title_001"
     ],
     "player_facing_title_guesses": [
       "Inter Sec Resource Gathering Cryopods",
-      "Inter Sec Resource Gathering Tech"
+      "Inter Sec Resource Gathering Tech",
+      "Intersec Blue Cryo 001"
     ],
-    "broker_variant_count": 2,
+    "broker_variant_count": 3,
     "broker_variants": [
       {
         "title_token": "@InterSec_ResourceGathering_Cryopods_Title",
@@ -55820,6 +56060,17 @@
         "description_token": "@InterSec_ResourceGathering_Tech_Desc",
         "mission_giver_token": "",
         "player_facing_debug_name": "IDS ResourceGathering Tech",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_resourcegathering.json"
+      },
+      {
+        "title_token": "@Intersec_BlueCryo_Title_001",
+        "title_guess": "Intersec Blue Cryo 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_BlueCryo_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "IDS ResourceGathering CryoP Blue",
         "mission_difficulty": 0,
         "money_reward": 0,
         "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_resourcegathering.json"
@@ -55861,13 +56112,31 @@
     "player_facing_title_guess": "Intersec Ship Wave Attack Draw Out Boss VH 001",
     "player_facing_title_tokens": [
       "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Title_001",
-      "@Intersec_ShipWaveAttack_DrawOutBoss_S_Title_001"
+      "@Intersec_ShipWaveAttack_DrawOutBoss_S_Title_001",
+      "@Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Title_001",
+      "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Title_001",
+      "@Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Title_001",
+      "@Intersec_ShipWaveAttack_H_Van_Title_001",
+      "@Intersec_ShipWaveAttack_VH_Van_Title_001",
+      "@Intersec_ShipWaveAttack_S_Van_Title_001",
+      "@Intersec_3Way_Title_Hard_001",
+      "@Intersec_3Way_Title_VeryHard_001",
+      "@Intersec_3Way_Title_Super_001"
     ],
     "player_facing_title_guesses": [
       "Intersec Ship Wave Attack Draw Out Boss VH 001",
-      "Intersec Ship Wave Attack Draw Out Boss S 001"
+      "Intersec Ship Wave Attack Draw Out Boss S 001",
+      "Intersec Ship Wave Attack Draw Out Boss H Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss VH Van 001",
+      "Intersec Ship Wave Attack Draw Out Boss S Van 001",
+      "Intersec Ship Wave Attack H Van 001",
+      "Intersec Ship Wave Attack VH Van 001",
+      "Intersec Ship Wave Attack S Van 001",
+      "Intersec 3 Way Hard 001",
+      "Intersec 3 Way Very Hard 001",
+      "Intersec 3 Way Super 001"
     ],
-    "broker_variant_count": 2,
+    "broker_variant_count": 11,
     "broker_variants": [
       {
         "title_token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Title_001",
@@ -55875,7 +56144,7 @@
         "title_hud_token": "",
         "description_token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Desc_001",
         "mission_giver_token": "",
-        "player_facing_debug_name": "Intersec ShipWaveAttack DrawOutBoss Nyx VeryHard",
+        "player_facing_debug_name": "Intersec DrawOutBoss Nyx Medium",
         "mission_difficulty": 0,
         "money_reward": 0,
         "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
@@ -55886,7 +56155,106 @@
         "title_hud_token": "",
         "description_token": "@Intersec_ShipWaveAttack_DrawOutBoss_S_Desc_001",
         "mission_giver_token": "",
-        "player_facing_debug_name": "Intersec ShipWaveAttack DrawOutBoss Nyx Super",
+        "player_facing_debug_name": "Intersec DrawOutBoss Nyx Hard",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack Draw Out Boss H Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec DrawOutBoss Nyx Hard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack Draw Out Boss VH Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec DrawOutBoss Nyx VeryHard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack Draw Out Boss S Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec DrawOutBoss Nyx Super Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_H_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack H Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_H_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec ShipWaveAttack Nyx Hard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_VH_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack VH Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_VH_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec ShipWaveAttack Nyx VeryHard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_ShipWaveAttack_S_Van_Title_001",
+        "title_guess": "Intersec Ship Wave Attack S Van 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_ShipWaveAttack_S_Van_Desc_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec ShipWaveAttack Nyx Super Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_3Way_Title_Hard_001",
+        "title_guess": "Intersec 3 Way Hard 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_3Way_Desc_Hard_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec 3Way Nyx Hard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_3Way_Title_VeryHard_001",
+        "title_guess": "Intersec 3 Way Very Hard 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_3Way_Desc_VeryHard_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec 3Way Nyx VeryHard Van",
+        "mission_difficulty": 0,
+        "money_reward": 0,
+        "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
+      },
+      {
+        "title_token": "@Intersec_3Way_Title_Super_001",
+        "title_guess": "Intersec 3 Way Super 001",
+        "title_hud_token": "",
+        "description_token": "@Intersec_3Way_Desc_Super_001",
+        "mission_giver_token": "",
+        "player_facing_debug_name": "Intersec 3Way Nyx Super Van",
         "mission_difficulty": 0,
         "money_reward": 0,
         "broker_source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"

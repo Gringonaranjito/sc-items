@@ -640,12 +640,39 @@
   },
   {
     "faction_company": "Intersecdefensesolutions",
+    "mission_id": "contractgenerator_intersec_boardship",
+    "mission_type": "Intersecdefensesolutions",
+    "name": "ContractGenerator.InterSec_BoardShip",
+    "record_type": "ContractGenerator",
+    "source_id": "8d81a125-ef3e-42a2-9c71-99a3d7179421",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_boardship.json"
+  },
+  {
+    "faction_company": "Intersecdefensesolutions",
+    "mission_id": "contractgenerator_intersec_defenddestructibleentities",
+    "mission_type": "Intersecdefensesolutions",
+    "name": "ContractGenerator.InterSec_DefendDestructibleEntities",
+    "record_type": "ContractGenerator",
+    "source_id": "5f632eb9-9f72-4897-935b-93d07303dc97",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defenddestructibleentities.json"
+  },
+  {
+    "faction_company": "Intersecdefensesolutions",
     "mission_id": "contractgenerator_intersec_defendship",
     "mission_type": "Intersecdefensesolutions",
     "name": "ContractGenerator.InterSec_DefendShip",
     "record_type": "ContractGenerator",
     "source_id": "db5a5f97-89b3-4b33-804c-7f944587a6fc",
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defendship.json"
+  },
+  {
+    "faction_company": "Intersecdefensesolutions",
+    "mission_id": "contractgenerator_intersec_killfps",
+    "mission_type": "Intersecdefensesolutions",
+    "name": "ContractGenerator.InterSec_KillFPS",
+    "record_type": "ContractGenerator",
+    "source_id": "68de6c2f-155c-4b1e-8190-a538a067acdd",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_killfps.json"
   },
   {
     "faction_company": "Intersecdefensesolutions",
@@ -9288,7 +9315,7 @@
       {
         "_Pointer_": "ptr:1",
         "_Type_": "MissionProperty",
-        "extendedTextToken": "",
+        "extendedTextToken": "Location",
         "missionVariableName": "MissionLocation_BP",
         "value": {
           "_Type_": "MissionPropertyValue_Location",
@@ -9322,10 +9349,10 @@
         }
       },
       {
-        "_Pointer_": "ptr:5",
+        "_Pointer_": "ptr:3",
         "_Type_": "MissionProperty",
         "extendedTextToken": "",
-        "missionVariableName": "MissionAccept_CN",
+        "missionVariableName": "TargetsOnBoard_BP",
         "value": {
           "_Type_": "MissionPropertyValue_Tags",
           "negativeTags": {
@@ -9343,7 +9370,7 @@
         "_Pointer_": "ptr:6",
         "_Type_": "MissionProperty",
         "extendedTextToken": "",
-        "missionVariableName": "MissionComplete_CN",
+        "missionVariableName": "MissionAccept_CN",
         "value": {
           "_Type_": "MissionPropertyValue_Tags",
           "negativeTags": {
@@ -9361,7 +9388,7 @@
         "_Pointer_": "ptr:7",
         "_Type_": "MissionProperty",
         "extendedTextToken": "",
-        "missionVariableName": "MissionAbandon_CN",
+        "missionVariableName": "MissionComplete_CN",
         "value": {
           "_Type_": "MissionPropertyValue_Tags",
           "negativeTags": {
@@ -9379,7 +9406,7 @@
         "_Pointer_": "ptr:8",
         "_Type_": "MissionProperty",
         "extendedTextToken": "",
-        "missionVariableName": "MissionFail_CN",
+        "missionVariableName": "MissionAbandon_CN",
         "value": {
           "_Type_": "MissionPropertyValue_Tags",
           "negativeTags": {
@@ -9394,21 +9421,21 @@
         }
       },
       {
-        "_Pointer_": "ptr:1",
+        "_Pointer_": "ptr:9",
         "_Type_": "MissionProperty",
-        "extendedTextToken": "Location",
-        "missionVariableName": "MissionLocation_BP",
+        "extendedTextToken": "",
+        "missionVariableName": "MissionFail_CN",
         "value": {
-          "_Type_": "MissionPropertyValue_Location",
-          "logErrorOnSearchFail": true,
-          "matchConditions": [
-            {
-              "_Type_": "DataSetMatchCondition_TagSearch",
-              "tagSearch": [],
-              "tagType": "General"
-            }
-          ],
-          "resourceTags": []
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
         }
       },
       {
@@ -9441,7 +9468,7 @@
         "source_block": {
           "_Pointer_": "ptr:1",
           "_Type_": "MissionProperty",
-          "extendedTextToken": "",
+          "extendedTextToken": "Location",
           "missionVariableName": "MissionLocation_BP",
           "value": {
             "_Type_": "MissionPropertyValue_Location",
@@ -9481,10 +9508,10 @@
       {
         "kind": "MissionProperty",
         "source_block": {
-          "_Pointer_": "ptr:5",
+          "_Pointer_": "ptr:3",
           "_Type_": "MissionProperty",
           "extendedTextToken": "",
-          "missionVariableName": "MissionAccept_CN",
+          "missionVariableName": "TargetsOnBoard_BP",
           "value": {
             "_Type_": "MissionPropertyValue_Tags",
             "negativeTags": {
@@ -9505,7 +9532,7 @@
           "_Pointer_": "ptr:6",
           "_Type_": "MissionProperty",
           "extendedTextToken": "",
-          "missionVariableName": "MissionComplete_CN",
+          "missionVariableName": "MissionAccept_CN",
           "value": {
             "_Type_": "MissionPropertyValue_Tags",
             "negativeTags": {
@@ -9526,7 +9553,7 @@
           "_Pointer_": "ptr:7",
           "_Type_": "MissionProperty",
           "extendedTextToken": "",
-          "missionVariableName": "MissionAbandon_CN",
+          "missionVariableName": "MissionComplete_CN",
           "value": {
             "_Type_": "MissionPropertyValue_Tags",
             "negativeTags": {
@@ -9547,7 +9574,7 @@
           "_Pointer_": "ptr:8",
           "_Type_": "MissionProperty",
           "extendedTextToken": "",
-          "missionVariableName": "MissionFail_CN",
+          "missionVariableName": "MissionAbandon_CN",
           "value": {
             "_Type_": "MissionPropertyValue_Tags",
             "negativeTags": {
@@ -9565,21 +9592,21 @@
       {
         "kind": "MissionProperty",
         "source_block": {
-          "_Pointer_": "ptr:1",
+          "_Pointer_": "ptr:9",
           "_Type_": "MissionProperty",
-          "extendedTextToken": "Location",
-          "missionVariableName": "MissionLocation_BP",
+          "extendedTextToken": "",
+          "missionVariableName": "MissionFail_CN",
           "value": {
-            "_Type_": "MissionPropertyValue_Location",
-            "logErrorOnSearchFail": true,
-            "matchConditions": [
-              {
-                "_Type_": "DataSetMatchCondition_TagSearch",
-                "tagSearch": [],
-                "tagType": "General"
-              }
-            ],
-            "resourceTags": []
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
           }
         }
       },
@@ -133878,6 +133905,535 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_courier.json"
   },
   {
+    "mission_id": "contracttemplate_eliminatespecific_lawful",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "name": "ContractTemplate.EliminateSpecific_Lawful",
+    "prerequisite_source_blocks": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "Location",
+        "missionVariableName": "BP_MissionLocation",
+        "value": {
+          "_Type_": "MissionPropertyValue_Location",
+          "logErrorOnSearchFail": true,
+          "matchConditions": [],
+          "resourceTags": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:2",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_SpawnDescriptions",
+        "value": {
+          "_Type_": "MissionPropertyValue_NPCSpawnDescriptions",
+          "spawnDescriptions": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:3",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "TargetName",
+        "missionVariableName": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_AIName",
+          "chanceOfNickName": 0.05,
+          "characterGivenLastName": "@LOC_UNINITIALIZED",
+          "characterGivenName": "@LOC_UNINITIALIZED",
+          "characterGivenNickName": "@LOC_UNINITIALIZED",
+          "characterNameData": "file://./../../../../../libs/foundry/records/characternamedata/humanmale.json",
+          "randomLastName": true,
+          "randomName": true,
+          "randomNickName": true
+        }
+      },
+      {
+        "_Pointer_": "ptr:4",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_SpawnTarget",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 1,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:5",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_TargetTags",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "016e2011-25c3-4a96-979d-8def1ab62003",
+                "_RecordName_": "Tag.016e2011-25c3-4a96-979d-8def1ab62003",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                "_RecordName_": "Tag.d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:6",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_AllowEmergentAI",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:7",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "AdditionalSpawnClosetManagerSearchTerms_BP",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_DontHarmAllies",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_DontHarmCivs",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionStart",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:12",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:13",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:14",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      }
+    ],
+    "prerequisites": [
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:1",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "Location",
+          "missionVariableName": "BP_MissionLocation",
+          "value": {
+            "_Type_": "MissionPropertyValue_Location",
+            "logErrorOnSearchFail": true,
+            "matchConditions": [],
+            "resourceTags": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:2",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_SpawnDescriptions",
+          "value": {
+            "_Type_": "MissionPropertyValue_NPCSpawnDescriptions",
+            "spawnDescriptions": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:3",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "TargetName",
+          "missionVariableName": "",
+          "value": {
+            "_Type_": "MissionPropertyValue_AIName",
+            "chanceOfNickName": 0.05,
+            "characterGivenLastName": "@LOC_UNINITIALIZED",
+            "characterGivenName": "@LOC_UNINITIALIZED",
+            "characterGivenNickName": "@LOC_UNINITIALIZED",
+            "characterNameData": "file://./../../../../../libs/foundry/records/characternamedata/humanmale.json",
+            "randomLastName": true,
+            "randomName": true,
+            "randomNickName": true
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:4",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_SpawnTarget",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 1,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:5",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_TargetTags",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "016e2011-25c3-4a96-979d-8def1ab62003",
+                  "_RecordName_": "Tag.016e2011-25c3-4a96-979d-8def1ab62003",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                  "_RecordName_": "Tag.d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:6",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_AllowEmergentAI",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:7",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "AdditionalSpawnClosetManagerSearchTerms_BP",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_DontHarmAllies",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_DontHarmCivs",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionStart",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:12",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:13",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:14",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      }
+    ],
+    "record_type": "ContractTemplate",
+    "source_id": "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful.json"
+  },
+  {
     "mission_id": "contracttemplate_eliminatespecific_lawful_ugf",
     "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
     "name": "ContractTemplate.EliminateSpecific_Lawful_UGF",
@@ -134405,6 +134961,535 @@
     "record_type": "ContractTemplate",
     "source_id": "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful_ugf.json"
+  },
+  {
+    "mission_id": "contracttemplate_eliminatespecific_lawful_withqt",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "name": "ContractTemplate.EliminateSpecific_Lawful_WithQT",
+    "prerequisite_source_blocks": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "Location",
+        "missionVariableName": "BP_MissionLocation",
+        "value": {
+          "_Type_": "MissionPropertyValue_Location",
+          "logErrorOnSearchFail": true,
+          "matchConditions": [],
+          "resourceTags": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:2",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_SpawnDescriptions",
+        "value": {
+          "_Type_": "MissionPropertyValue_NPCSpawnDescriptions",
+          "spawnDescriptions": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:3",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "TargetName",
+        "missionVariableName": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_AIName",
+          "chanceOfNickName": 0.05,
+          "characterGivenLastName": "@LOC_UNINITIALIZED",
+          "characterGivenName": "@LOC_UNINITIALIZED",
+          "characterGivenNickName": "@LOC_UNINITIALIZED",
+          "characterNameData": "file://./../../../../../libs/foundry/records/characternamedata/humanmale.json",
+          "randomLastName": true,
+          "randomName": true,
+          "randomNickName": true
+        }
+      },
+      {
+        "_Pointer_": "ptr:4",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_SpawnTarget",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 1,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:5",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_TargetTags",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "016e2011-25c3-4a96-979d-8def1ab62003",
+                "_RecordName_": "Tag.016e2011-25c3-4a96-979d-8def1ab62003",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                "_RecordName_": "Tag.d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:6",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_AllowEmergentAI",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:7",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "AdditionalSpawnClosetManagerSearchTerms_BP",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_DontHarmAllies",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "BP_DontHarmCivs",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 0,
+              "variation": 0,
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionStart",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:12",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:13",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:14",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      }
+    ],
+    "prerequisites": [
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:1",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "Location",
+          "missionVariableName": "BP_MissionLocation",
+          "value": {
+            "_Type_": "MissionPropertyValue_Location",
+            "logErrorOnSearchFail": true,
+            "matchConditions": [],
+            "resourceTags": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:2",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_SpawnDescriptions",
+          "value": {
+            "_Type_": "MissionPropertyValue_NPCSpawnDescriptions",
+            "spawnDescriptions": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:3",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "TargetName",
+          "missionVariableName": "",
+          "value": {
+            "_Type_": "MissionPropertyValue_AIName",
+            "chanceOfNickName": 0.05,
+            "characterGivenLastName": "@LOC_UNINITIALIZED",
+            "characterGivenName": "@LOC_UNINITIALIZED",
+            "characterGivenNickName": "@LOC_UNINITIALIZED",
+            "characterNameData": "file://./../../../../../libs/foundry/records/characternamedata/humanmale.json",
+            "randomLastName": true,
+            "randomName": true,
+            "randomNickName": true
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:4",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_SpawnTarget",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 1,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:5",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_TargetTags",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "016e2011-25c3-4a96-979d-8def1ab62003",
+                  "_RecordName_": "Tag.016e2011-25c3-4a96-979d-8def1ab62003",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                  "_RecordName_": "Tag.d9846151-8bb6-4a18-970a-b6f1ea10c27f",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:6",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_AllowEmergentAI",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:7",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "AdditionalSpawnClosetManagerSearchTerms_BP",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_DontHarmAllies",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "BP_DontHarmCivs",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 0,
+                "variation": 0,
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionStart",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:12",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:13",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:14",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      }
+    ],
+    "record_type": "ContractTemplate",
+    "source_id": "b5e1f4db-b6aa-4683-b807-0d8984a7de89",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful_withqt.json"
   },
   {
     "mission_id": "contracttemplate_eliminatespecific_parentlocation",
@@ -220537,6 +221622,162 @@
           "_Type_": "MissionPropertyValue_HaulingOrders",
           "haulingOrderContent": []
         }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
       }
     ],
     "prerequisites": [
@@ -220670,6 +221911,174 @@
             "haulingOrderContent": []
           }
         }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
       }
     ],
     "record_type": "ContractTemplate",
@@ -220790,6 +222199,162 @@
         "value": {
           "_Type_": "MissionPropertyValue_HaulingOrders",
           "haulingOrderContent": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionStart",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
         }
       },
       {
@@ -221048,6 +222613,174 @@
           "value": {
             "_Type_": "MissionPropertyValue_HaulingOrders",
             "haulingOrderContent": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionStart",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
           }
         }
       },
@@ -221320,6 +223053,162 @@
         }
       },
       {
+        "_Pointer_": "ptr:13",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionStart",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:16",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:15",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:14",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
         "_Type_": "MissionProperty",
         "extendedTextToken": "System",
         "missionVariableName": "",
@@ -221368,6 +223257,41 @@
               "dependentProperties": [],
               "textId": "@LOC_UNINITIALIZED",
               "value": "",
+              "weighting": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "LocationsToScan_BP",
+        "value": {
+          "_Type_": "MissionPropertyValue_Locations",
+          "failIfMinAmountNotFound": false,
+          "logErrorOnSearchFail": false,
+          "matchConditions": [],
+          "maxLocationsToFind": 3,
+          "minLocationsToFind": 2,
+          "resourceTags": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "Range",
+        "missionVariableName": "RangeToCompleteFind_BP",
+        "value": {
+          "_Type_": "MissionPropertyValue_Integer",
+          "options": [
+            {
+              "DEBUG_forceChooseThisOption": false,
+              "_Type_": "MissionPropertyValueOption_Integer",
+              "dependentProperties": [],
+              "textId": "@LOC_UNINITIALIZED",
+              "value": 500,
+              "variation": 0,
               "weighting": 1.0
             }
           ]
@@ -221443,41 +223367,6 @@
             "_Type_": "TagList",
             "tags": []
           }
-        }
-      },
-      {
-        "_Pointer_": "ptr:8",
-        "_Type_": "MissionProperty",
-        "extendedTextToken": "",
-        "missionVariableName": "LocationsToScan_BP",
-        "value": {
-          "_Type_": "MissionPropertyValue_Locations",
-          "failIfMinAmountNotFound": false,
-          "logErrorOnSearchFail": false,
-          "matchConditions": [],
-          "maxLocationsToFind": 3,
-          "minLocationsToFind": 2,
-          "resourceTags": []
-        }
-      },
-      {
-        "_Pointer_": "ptr:9",
-        "_Type_": "MissionProperty",
-        "extendedTextToken": "Range",
-        "missionVariableName": "RangeToCompleteFind_BP",
-        "value": {
-          "_Type_": "MissionPropertyValue_Integer",
-          "options": [
-            {
-              "DEBUG_forceChooseThisOption": false,
-              "_Type_": "MissionPropertyValueOption_Integer",
-              "dependentProperties": [],
-              "textId": "@LOC_UNINITIALIZED",
-              "value": 500,
-              "variation": 0,
-              "weighting": 1.0
-            }
-          ]
         }
       }
     ],
@@ -221616,6 +223505,174 @@
       {
         "kind": "MissionProperty",
         "source_block": {
+          "_Pointer_": "ptr:13",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionStart",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:16",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:15",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:14",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
           "_Type_": "MissionProperty",
           "extendedTextToken": "System",
           "missionVariableName": "",
@@ -221670,6 +223727,47 @@
                 "dependentProperties": [],
                 "textId": "@LOC_UNINITIALIZED",
                 "value": "",
+                "weighting": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "LocationsToScan_BP",
+          "value": {
+            "_Type_": "MissionPropertyValue_Locations",
+            "failIfMinAmountNotFound": false,
+            "logErrorOnSearchFail": false,
+            "matchConditions": [],
+            "maxLocationsToFind": 3,
+            "minLocationsToFind": 2,
+            "resourceTags": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "Range",
+          "missionVariableName": "RangeToCompleteFind_BP",
+          "value": {
+            "_Type_": "MissionPropertyValue_Integer",
+            "options": [
+              {
+                "DEBUG_forceChooseThisOption": false,
+                "_Type_": "MissionPropertyValueOption_Integer",
+                "dependentProperties": [],
+                "textId": "@LOC_UNINITIALIZED",
+                "value": 500,
+                "variation": 0,
                 "weighting": 1.0
               }
             ]
@@ -221757,47 +223855,6 @@
               "_Type_": "TagList",
               "tags": []
             }
-          }
-        }
-      },
-      {
-        "kind": "MissionProperty",
-        "source_block": {
-          "_Pointer_": "ptr:8",
-          "_Type_": "MissionProperty",
-          "extendedTextToken": "",
-          "missionVariableName": "LocationsToScan_BP",
-          "value": {
-            "_Type_": "MissionPropertyValue_Locations",
-            "failIfMinAmountNotFound": false,
-            "logErrorOnSearchFail": false,
-            "matchConditions": [],
-            "maxLocationsToFind": 3,
-            "minLocationsToFind": 2,
-            "resourceTags": []
-          }
-        }
-      },
-      {
-        "kind": "MissionProperty",
-        "source_block": {
-          "_Pointer_": "ptr:9",
-          "_Type_": "MissionProperty",
-          "extendedTextToken": "Range",
-          "missionVariableName": "RangeToCompleteFind_BP",
-          "value": {
-            "_Type_": "MissionPropertyValue_Integer",
-            "options": [
-              {
-                "DEBUG_forceChooseThisOption": false,
-                "_Type_": "MissionPropertyValueOption_Integer",
-                "dependentProperties": [],
-                "textId": "@LOC_UNINITIALIZED",
-                "value": 500,
-                "variation": 0,
-                "weighting": 1.0
-              }
-            ]
           }
         }
       }
@@ -221921,6 +223978,162 @@
           "_Type_": "MissionPropertyValue_HaulingOrders",
           "haulingOrderContent": []
         }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
       }
     ],
     "prerequisites": [
@@ -222052,6 +224265,174 @@
           "value": {
             "_Type_": "MissionPropertyValue_HaulingOrders",
             "haulingOrderContent": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
           }
         }
       }
@@ -222181,6 +224562,162 @@
               "minAmount": 1
             }
           ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
         }
       }
     ],
@@ -222322,6 +224859,174 @@
             ]
           }
         }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
       }
     ],
     "record_type": "ContractTemplate",
@@ -222442,6 +225147,162 @@
         "value": {
           "_Type_": "MissionPropertyValue_HaulingOrders",
           "haulingOrderContent": []
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
         }
       }
     ],
@@ -222574,6 +225435,174 @@
           "value": {
             "_Type_": "MissionPropertyValue_HaulingOrders",
             "haulingOrderContent": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
           }
         }
       }
@@ -224625,6 +227654,162 @@
           "_Type_": "MissionPropertyValue_HaulingOrders",
           "haulingOrderContent": []
         }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
       }
     ],
     "prerequisites": [
@@ -224756,6 +227941,174 @@
           "value": {
             "_Type_": "MissionPropertyValue_HaulingOrders",
             "haulingOrderContent": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:9",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
           }
         }
       }
@@ -225344,6 +228697,162 @@
         }
       },
       {
+        "_Pointer_": "ptr:10",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionStart",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:13",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:12",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:11",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              {
+                "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              },
+              {
+                "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+              }
+            ]
+          }
+        }
+      },
+      {
         "_Type_": "MissionProperty",
         "extendedTextToken": "System",
         "missionVariableName": "",
@@ -225599,6 +229108,174 @@
           "value": {
             "_Type_": "MissionPropertyValue_HaulingOrders",
             "haulingOrderContent": []
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:10",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionStart",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:13",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:12",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:11",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": [
+                {
+                  "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                },
+                {
+                  "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json"
+                }
+              ]
+            }
           }
         }
       },
@@ -282062,6 +285739,7 @@
         }
       },
       {
+        "_Pointer_": "ptr:3",
         "_Type_": "MissionProperty",
         "extendedTextToken": "",
         "missionVariableName": "FinalWaveWithTarget_BP",
@@ -282105,6 +285783,88 @@
               "weighting": 1.0
             }
           ]
+        }
+      },
+      {
+        "_Pointer_": "ptr:5",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAccept",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionAbandon",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:7",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionFail",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Pointer_": "ptr:6",
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "CN_MissionComplete",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []
+          },
+          "options": [],
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []
+          }
+        }
+      },
+      {
+        "_Type_": "MissionProperty",
+        "extendedTextToken": "",
+        "missionVariableName": "FinalWaveWithTarget_BP",
+        "value": {
+          "_Type_": "MissionPropertyValue_ShipSpawnDescriptions",
+          "allowedForMissionRestrictedDeliveries": false,
+          "spawnDescriptions": []
         }
       },
       {
@@ -282256,6 +286016,7 @@
       {
         "kind": "MissionProperty",
         "source_block": {
+          "_Pointer_": "ptr:3",
           "_Type_": "MissionProperty",
           "extendedTextToken": "",
           "missionVariableName": "FinalWaveWithTarget_BP",
@@ -282305,6 +286066,103 @@
                 "weighting": 1.0
               }
             ]
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:5",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAccept",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:8",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionAbandon",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:7",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionFail",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Pointer_": "ptr:6",
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "CN_MissionComplete",
+          "value": {
+            "_Type_": "MissionPropertyValue_Tags",
+            "negativeTags": {
+              "_Type_": "TagList",
+              "tags": []
+            },
+            "options": [],
+            "tags": {
+              "_Type_": "TagList",
+              "tags": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "MissionProperty",
+        "source_block": {
+          "_Type_": "MissionProperty",
+          "extendedTextToken": "",
+          "missionVariableName": "FinalWaveWithTarget_BP",
+          "value": {
+            "_Type_": "MissionPropertyValue_ShipSpawnDescriptions",
+            "allowedForMissionRestrictedDeliveries": false,
+            "spawnDescriptions": []
           }
         }
       },

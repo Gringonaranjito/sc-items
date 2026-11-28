@@ -3329,6 +3329,43 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminateboss lawful ugf.json"
   },
   {
+    "mission_id": "ContractTemplate.EliminateSpecific Lawful",
+    "title": "Eliminate Specific Lawful",
+    "title_token": "",
+    "mission_giver": "",
+    "mission_giver_token": "",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "faction_company": "",
+    "required_rank": "",
+    "required_mission_count": 0,
+    "required_missions": [],
+    "system_guess": "",
+    "location_guess": "",
+    "location_availability_paths": [],
+    "location_availability_labels": [],
+    "variant_kinds": [
+      "standard"
+    ],
+    "can_reaccept_after_abandoning": null,
+    "can_reaccept_after_failing": null,
+    "has_personal_cooldown": null,
+    "personal_cooldown_time": 0,
+    "abandoned_cooldown_time": 0,
+    "once_only": null,
+    "notify_on_available": null,
+    "required_active_scenarios_count": 0,
+    "source_contract_kinds": [],
+    "source_prerequisite_types": [],
+    "source_generator_debug_names": [],
+    "same_session_required_known": false,
+    "same_session_required": null,
+    "same_session_rule_confidence": "unknown",
+    "runtime_only_possible": false,
+    "availability_confidence": "low",
+    "source": "scminersdb",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful.json"
+  },
+  {
     "mission_id": "ContractTemplate.EliminateSpecific Lawful UGF",
     "title": "Eliminate Specific Lawful UGF",
     "title_token": "",
@@ -3364,6 +3401,43 @@
     "availability_confidence": "low",
     "source": "scminersdb",
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful ugf.json"
+  },
+  {
+    "mission_id": "ContractTemplate.EliminateSpecific Lawful WithQT",
+    "title": "Eliminate Specific Lawful With QT",
+    "title_token": "",
+    "mission_giver": "",
+    "mission_giver_token": "",
+    "mission_type": "File://./../../../../../Libs/Foundry/Records/Missiontype/Pu/Bountyhunter.Json",
+    "faction_company": "",
+    "required_rank": "",
+    "required_mission_count": 0,
+    "required_missions": [],
+    "system_guess": "",
+    "location_guess": "",
+    "location_availability_paths": [],
+    "location_availability_labels": [],
+    "variant_kinds": [
+      "standard"
+    ],
+    "can_reaccept_after_abandoning": null,
+    "can_reaccept_after_failing": null,
+    "has_personal_cooldown": null,
+    "personal_cooldown_time": 0,
+    "abandoned_cooldown_time": 0,
+    "once_only": null,
+    "notify_on_available": null,
+    "required_active_scenarios_count": 0,
+    "source_contract_kinds": [],
+    "source_prerequisite_types": [],
+    "source_generator_debug_names": [],
+    "same_session_required_known": false,
+    "same_session_required": null,
+    "same_session_rule_confidence": "unknown",
+    "runtime_only_possible": false,
+    "availability_confidence": "low",
+    "source": "scminersdb",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific lawful withqt.json"
   },
   {
     "mission_id": "ContractTemplate.PVP KillPlayerBounty",
@@ -22332,6 +22406,94 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defendship.json"
   },
   {
+    "mission_id": "ContractGenerator.InterSec BoardShip",
+    "title": "Inter Sec Board Ship",
+    "title_token": "@Intersec_BoardShip_ShatteredBlade_Title_001",
+    "mission_giver": "Intersecdefensesolutions",
+    "mission_giver_token": "",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "required_rank": "",
+    "required_mission_count": 0,
+    "required_missions": [],
+    "system_guess": "",
+    "location_guess": "",
+    "location_availability_paths": [],
+    "location_availability_labels": [],
+    "variant_kinds": [
+      "standard"
+    ],
+    "can_reaccept_after_abandoning": null,
+    "can_reaccept_after_failing": null,
+    "has_personal_cooldown": null,
+    "personal_cooldown_time": 0,
+    "abandoned_cooldown_time": 0,
+    "once_only": null,
+    "notify_on_available": null,
+    "required_active_scenarios_count": 0,
+    "source_contract_kinds": [
+      "contracts"
+    ],
+    "source_prerequisite_types": [
+      "ContractPrerequisite_Locality"
+    ],
+    "source_generator_debug_names": [
+      "InterSec BoardShip"
+    ],
+    "same_session_required_known": false,
+    "same_session_required": null,
+    "same_session_rule_confidence": "unknown",
+    "runtime_only_possible": false,
+    "availability_confidence": "low",
+    "source": "scminersdb",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec boardship.json"
+  },
+  {
+    "mission_id": "ContractGenerator.InterSec KillFPS",
+    "title": "Inter Sec Kill FPS",
+    "title_token": "@Intersec_ElimAux_ShatteredBlade_Med_Title_001",
+    "mission_giver": "Intersecdefensesolutions",
+    "mission_giver_token": "",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "required_rank": "",
+    "required_mission_count": 0,
+    "required_missions": [],
+    "system_guess": "",
+    "location_guess": "",
+    "location_availability_paths": [],
+    "location_availability_labels": [],
+    "variant_kinds": [
+      "standard"
+    ],
+    "can_reaccept_after_abandoning": null,
+    "can_reaccept_after_failing": null,
+    "has_personal_cooldown": null,
+    "personal_cooldown_time": 0,
+    "abandoned_cooldown_time": 0,
+    "once_only": null,
+    "notify_on_available": null,
+    "required_active_scenarios_count": 1,
+    "source_contract_kinds": [
+      "contracts"
+    ],
+    "source_prerequisite_types": [
+      "ContractPrerequisite_CrimeStat",
+      "ContractPrerequisite_Locality"
+    ],
+    "source_generator_debug_names": [
+      "InterSecDefenseSolutions KillFPS Nyx",
+      "Intersec EliminateSpecific Rank1"
+    ],
+    "same_session_required_known": false,
+    "same_session_required": null,
+    "same_session_rule_confidence": "unknown",
+    "runtime_only_possible": true,
+    "availability_confidence": "low",
+    "source": "scminersdb",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec killfps.json"
+  },
+  {
     "mission_id": "ContractGenerator.InterSec KillShip",
     "title": "New Defense Contract: [Target Name] Elimination",
     "title_token": "@Intersec_KillShip_Title_Intro_001",
@@ -22468,7 +22630,9 @@
     "source_generator_debug_names": [
       "InterSecDefenseSolutions ResourceGathering",
       "IDS ResourceGathering CryoP",
-      "IDS ResourceGathering Tech"
+      "IDS ResourceGathering Tech",
+      "InterSecDefenseSolutions ResourceGathering Career",
+      "IDS ResourceGathering CryoP Blue"
     ],
     "same_session_required_known": false,
     "same_session_required": null,
@@ -22477,6 +22641,51 @@
     "availability_confidence": "low",
     "source": "scminersdb",
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec resourcegathering.json"
+  },
+  {
+    "mission_id": "ContractGenerator.InterSec DefendDestructibleEntities",
+    "title": "Stop Gang From Destroying [Objects]",
+    "title_token": "@Headhunters_DefendDestructibleEntites_H_Title_001",
+    "mission_giver": "Intersecdefensesolutions",
+    "mission_giver_token": "",
+    "mission_type": "Intersecdefensesolutions",
+    "faction_company": "Intersecdefensesolutions",
+    "required_rank": "",
+    "required_mission_count": 0,
+    "required_missions": [],
+    "system_guess": "",
+    "location_guess": "",
+    "location_availability_paths": [],
+    "location_availability_labels": [],
+    "variant_kinds": [
+      "standard"
+    ],
+    "can_reaccept_after_abandoning": null,
+    "can_reaccept_after_failing": null,
+    "has_personal_cooldown": null,
+    "personal_cooldown_time": 0,
+    "abandoned_cooldown_time": 0,
+    "once_only": null,
+    "notify_on_available": null,
+    "required_active_scenarios_count": 0,
+    "source_contract_kinds": [
+      "contracts"
+    ],
+    "source_prerequisite_types": [
+      "ContractPrerequisite_LocationProperty",
+      "ContractPrerequisite_Locality"
+    ],
+    "source_generator_debug_names": [
+      "InterSec DefendDestructibleEntities",
+      "InterSec DefendDestructibleEntities Nyx Hard"
+    ],
+    "same_session_required_known": false,
+    "same_session_required": null,
+    "same_session_rule_confidence": "unknown",
+    "runtime_only_possible": false,
+    "availability_confidence": "low",
+    "source": "scminersdb",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary guild/intersecdefensesolutions/intersec defenddestructibleentities.json"
   },
   {
     "mission_id": "ContractGenerator.InterSec StationAssault",
@@ -22562,9 +22771,20 @@
       "ContractPrerequisite_Locality"
     ],
     "source_generator_debug_names": [
-      "Intersec ShipWaveAttack DrawOutBoss Nyx Career",
-      "Intersec ShipWaveAttack DrawOutBoss Nyx VeryHard",
-      "Intersec ShipWaveAttack DrawOutBoss Nyx Super"
+      "Intersec DrawOutBoss Nyx Career",
+      "Intersec DrawOutBoss Nyx Medium",
+      "Intersec DrawOutBoss Nyx Hard",
+      "Intersec DrawOutBoss Nyx Hard Van",
+      "Intersec DrawOutBoss Nyx VeryHard Van",
+      "Intersec DrawOutBoss Nyx Super Van",
+      "Intersec ShipWaveAttack Nyx Career",
+      "Intersec ShipWaveAttack Nyx Hard Van",
+      "Intersec ShipWaveAttack Nyx VeryHard Van",
+      "Intersec ShipWaveAttack Nyx Super Van",
+      "Intersec 3Way Nyx Career",
+      "Intersec 3Way Nyx Hard Van",
+      "Intersec 3Way Nyx VeryHard Van",
+      "Intersec 3Way Nyx Super Van"
     ],
     "same_session_required_known": false,
     "same_session_required": null,

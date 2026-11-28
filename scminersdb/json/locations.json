@@ -1322,6 +1322,18 @@
   {
     "hierarchy_level": 0,
     "location_kind": "Entity Class Definition",
+    "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun",
+    "path_chain": [
+      "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun"
+    ],
+    "record_type": "EntityClassDefinition",
+    "source_id": "d2c0df38-b1c6-4bf0-b047-00699a1813e1",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/fillerstation/salvage_fillerstation_screen_hyun.json",
+    "system": "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Entity Class Definition",
     "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_MISC_Fortune",
     "path_chain": [
       "EntityClassDefinition.Salvage_Fillerstation_Screen_MISC_Fortune"
@@ -1402,6 +1414,18 @@
     "source_id": "d32fe366-2c38-472d-b9ab-48b45963e04b",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_drak_vulture.json",
     "system": "EntityClassDefinition.SalvageFillerStation_DRAK_Vulture"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Entity Class Definition",
+    "name": "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun",
+    "path_chain": [
+      "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun"
+    ],
+    "record_type": "EntityClassDefinition",
+    "source_id": "335f3cc8-9df2-4a7f-a37f-5c47c3409ced",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_gama_hyun.json",
+    "system": "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun"
   },
   {
     "hierarchy_level": 0,
@@ -6410,6 +6434,18 @@
     "source_id": "6eb6d82c-637d-4dd6-bf74-d2282983f676",
     "source_path": "starbreaker/libs/foundry/records/starmap/pu/asteroidclusterbase_nyx_social_keeger_004.json",
     "system": "StarMapObject.AsteroidClusterBase_Nyx_Social_Keeger_004"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Star Map Object",
+    "name": "StarMapObject.AsteroidClusterBase_Nyx_VanduulInc",
+    "path_chain": [
+      "StarMapObject.AsteroidClusterBase_Nyx_VanduulInc"
+    ],
+    "record_type": "StarMapObject",
+    "source_id": "d7e52f94-d2b6-4c50-be3e-1901968491a5",
+    "source_path": "starbreaker/libs/foundry/records/starmap/pu/asteroidclusterbase_nyx_vanduulinc.json",
+    "system": "StarMapObject.AsteroidClusterBase_Nyx_VanduulInc"
   },
   {
     "hierarchy_level": 0,
@@ -36674,6 +36710,18 @@
   {
     "hierarchy_level": 0,
     "location_kind": "Vehicle Landing Gear System",
+    "name": "VehicleLandingGearSystem.ANVL_Liberator_LandingSystem",
+    "path_chain": [
+      "VehicleLandingGearSystem.ANVL_Liberator_LandingSystem"
+    ],
+    "record_type": "VehicleLandingGearSystem",
+    "source_id": "896e8cea-f9fe-43b3-97f7-1e9cdda6249d",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/anvl_liberator_landingsystem.json",
+    "system": "VehicleLandingGearSystem.ANVL_Liberator_LandingSystem"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Vehicle Landing Gear System",
     "name": "VehicleLandingGearSystem.ANVL_Lightning_F8_LandingSystem",
     "path_chain": [
       "VehicleLandingGearSystem.ANVL_Lightning_F8_LandingSystem"
@@ -37106,6 +37154,18 @@
   {
     "hierarchy_level": 0,
     "location_kind": "Vehicle Landing Gear System",
+    "name": "VehicleLandingGearSystem.DRAK_Marauder_LandingSystem",
+    "path_chain": [
+      "VehicleLandingGearSystem.DRAK_Marauder_LandingSystem"
+    ],
+    "record_type": "VehicleLandingGearSystem",
+    "source_id": "7fd22a7a-0d9a-4fc6-b905-2f745e811ca7",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/drak_marauder_landingsystem.json",
+    "system": "VehicleLandingGearSystem.DRAK_Marauder_LandingSystem"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Vehicle Landing Gear System",
     "name": "VehicleLandingGearSystem.DRAK_Pitbull_LandingSystem",
     "path_chain": [
       "VehicleLandingGearSystem.DRAK_Pitbull_LandingSystem"
@@ -37162,6 +37222,18 @@
     "source_id": "3750ca81-0d2a-48a9-86fa-5a72e2c522ce",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/espr_talon_landingsystem.json",
     "system": "VehicleLandingGearSystem.ESPR_Talon_LandingSystem"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Vehicle Landing Gear System",
+    "name": "VehicleLandingGearSystem.GAMA_Hyun_LandingSystem",
+    "path_chain": [
+      "VehicleLandingGearSystem.GAMA_Hyun_LandingSystem"
+    ],
+    "record_type": "VehicleLandingGearSystem",
+    "source_id": "6dfa3911-34a3-4b2c-8c44-7123a3935c61",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/gama_hyun_landingsystem.json",
+    "system": "VehicleLandingGearSystem.GAMA_Hyun_LandingSystem"
   },
   {
     "hierarchy_level": 0,
@@ -37750,6 +37822,18 @@
     "source_id": "7dd6fb8e-36c5-4cef-9db3-937f2cc52927",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/rsi_constellation_taurus_landingsystem.json",
     "system": "VehicleLandingGearSystem.RSI_Constellation_Taurus_LandingSystem"
+  },
+  {
+    "hierarchy_level": 0,
+    "location_kind": "Vehicle Landing Gear System",
+    "name": "VehicleLandingGearSystem.RSI_Galaxy_LandingSystem",
+    "path_chain": [
+      "VehicleLandingGearSystem.RSI_Galaxy_LandingSystem"
+    ],
+    "record_type": "VehicleLandingGearSystem",
+    "source_id": "9412a70e-85a1-4102-bd79-ab98e64571af",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/landingsystem/rsi_galaxy_landingsystem.json",
+    "system": "VehicleLandingGearSystem.RSI_Galaxy_LandingSystem"
   },
   {
     "hierarchy_level": 0,

@@ -324,6 +324,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.ARMR_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.ARMR_ANVL_Lightning_F8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_anvl_lightning_f8.json",
     "status": "Flyable",
@@ -618,6 +624,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.ARMR_DRAK_marauder",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.ARMR_DRAK_Mule",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_drak_mule.json",
     "status": "Flyable",
@@ -666,6 +678,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.ARMR_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_gama_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.ARMR_GAMA_Railen",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_gama_railen.json",
     "status": "Flyable",
@@ -710,6 +728,12 @@
   {
     "name": "EntityClassDefinition.ARMR_GRIN_MTC",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_grin_mtc.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.ARMR_GRIN_PTV",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_grin_ptv.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -1158,6 +1182,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.ARMR_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.ARMR_RSI_Hermes",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_rsi_hermes.json",
     "status": "Flyable",
@@ -1410,6 +1440,18 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Left",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_left.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Right",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_right.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.BMBRCK_S03_AEGS_Eclipse",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/bmbrck_s03_aegs_eclipse.json",
     "status": "Flyable",
@@ -1496,6 +1538,12 @@
   {
     "name": "EntityClassDefinition.Cargo_ShipMining_Pod_Golem_BTGL",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_golem_btgl.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Cargo_ShipMining_Pod_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -1878,6 +1926,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_ANVL_Lightning_F8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_lightning_f8.json",
     "status": "Flyable",
@@ -2190,6 +2244,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_DRAK_Marauder",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_DRAK_Pitbull",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_pitbull.json",
     "status": "Flyable",
@@ -2222,6 +2282,12 @@
   {
     "name": "EntityClassDefinition.Controller_Flight_ESPR_Talon_Shrike",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_espr_talon_shrike.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Controller_Flight_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -2670,6 +2736,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_RSI_Hermes",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_hermes.json",
     "status": "Flyable",
@@ -2990,6 +3062,12 @@
   {
     "name": "EntityClassDefinition.Controller_Salvage_DRAK_Vulture",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_salvage_drak_vulture.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Controller_Salvage_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_salvage_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -3672,6 +3750,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Drak_Marauder_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/drak_marauder_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.ESPR_Prowler_Utility_Tractor_Beam_Arm",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/tractorbeam/espr_prowler_utility_tractor_beam_arm.json",
     "status": "Flyable",
@@ -3932,6 +4016,12 @@
   {
     "name": "EntityClassDefinition.Fuse_subItem_standard",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/subitem/fuses/fuse_subitem_standard.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.GAMA_Hyun_Mining_Arm",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningarm/gama_hyun_mining_arm.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -4236,6 +4326,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.HTNK_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.HTNK_ANVL_Lightning_F8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_anvl_lightning_f8.json",
     "status": "Flyable",
@@ -4506,6 +4602,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.HTNK_DRAK_Marauder",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.HTNK_DRAK_Pitbull",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_drak_pitbull.json",
     "status": "Flyable",
@@ -4532,6 +4634,12 @@
   {
     "name": "EntityClassDefinition.HTNK_ESPR_Talon",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_espr_talon.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.HTNK_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -4968,6 +5076,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.HTNK_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.HTNK_RSI_Hermes",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_rsi_hermes.json",
     "status": "Flyable",
@@ -5298,6 +5412,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.INTK_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.INTK_ANVL_Lightning_F8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_anvl_lightning_f8.json",
     "status": "Flyable",
@@ -5576,6 +5696,12 @@
   {
     "name": "EntityClassDefinition.INTK_FuelIntake_GAMA_Tyilui",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_fuelintake_gama_tyilui.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.INTK_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -5912,6 +6038,12 @@
   {
     "name": "EntityClassDefinition.INTK_RSI_Constellation_Taurus_GS",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_rsi_constellation_taurus_gs.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.INTK_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -6924,6 +7056,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.MRCK_S05_GAMA_Hyun_Octo_S02",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_gama_hyun_octo_s02.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.MRCK_S05_MISC_Freelancer_MIS_Left",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/misc/mrck_s05_misc_freelancer_mis_left.json",
     "status": "Flyable",
@@ -7004,6 +7142,12 @@
   {
     "name": "EntityClassDefinition.MRCK_S05_RSI_Constellation_GS_Right",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/rsi/mrck_s05_rsi_constellation_gs_right.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.MRCK_S05_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -8178,6 +8322,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Aurora_Mk2_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Aurora_Mk2_Pink_Green_Purple",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_pink_green_purple.json",
     "status": "Flyable",
@@ -8204,6 +8354,12 @@
   {
     "name": "EntityClassDefinition.Paint_Aurora_Mk2_Template",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Aurora_Mk2_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -8850,6 +9006,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Corsair_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_corsair_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Corsair_Green_Black",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_corsair_green_black.json",
     "status": "Flyable",
@@ -9228,6 +9390,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Defender_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Defender_IAE2951_Black_Blue",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_iae2951_black_blue.json",
     "status": "Flyable",
@@ -9254,6 +9422,12 @@
   {
     "name": "EntityClassDefinition.Paint_Defender_Template",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Defender_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -9314,6 +9488,30 @@
   {
     "name": "EntityClassDefinition.Paint_Dragonfly_Yellow",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_dragonfly_yellow.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_black_black_gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_black_black_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_blue_blue_yellow",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_blue_blue_yellow.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_red_grey_black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_red_grey_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_yellow_black_grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_yellow_black_grey.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -9572,6 +9770,54 @@
   {
     "name": "EntityClassDefinition.Paint_FuryLX_White_Blue_Grey",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_furylx_white_blue_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Black_Black_Orange",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_black_orange.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Black_Red_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_red_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Orange_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_orange_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Galaxy_White_Black_Brown",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_white_black_brown.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -10374,6 +10620,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Hurricane_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Hurricane_IAE2950_Grey_Blue",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_iae2950_grey_blue.json",
     "status": "Flyable",
@@ -10388,6 +10640,36 @@
   {
     "name": "EntityClassDefinition.Paint_Hurricane_microTech_Security",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_microtech_security.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Hurricane_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_white_blue_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Hyun_Black_Black_Black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_black_black_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Hyun_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_blue_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Hyun_Pink_Purple_Black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_pink_purple_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Hyun_White_Grey_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_white_grey_gold.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -10542,6 +10824,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Ironclad_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_ironclad_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Ironclad_Cream_Silver_Silver",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_ironclad_cream_silver_silver.json",
     "status": "Flyable",
@@ -10592,6 +10880,42 @@
   {
     "name": "EntityClassDefinition.Paint_L22_Wolf_White_Grey_White_Spots",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_l22_wolf_white_grey_white_spots.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_Black_Black_Yellow_Stripe",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_black_black_yellow_stripe.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_Copper_Copper_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_copper_copper_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_Green_Grey_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_green_grey_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_White_Black_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_black_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Liberator_White_Red_Red_Wings",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_red_red_wings.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -10704,6 +11028,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_M80_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_m80_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_M80_red_black_blue",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_m80_red_black_blue.json",
     "status": "Flyable",
@@ -10790,6 +11120,12 @@
   {
     "name": "EntityClassDefinition.Paint_Meteor_Blue_Black_Red_Metal",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_black_red_metal.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Meteor_Blue_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_blue_gold.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -10884,6 +11220,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Moth_Green_Grey_Blue",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_green_grey_blue.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Moth_green_grey_orange",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_green_grey_orange.json",
     "status": "Flyable",
@@ -10892,6 +11234,18 @@
   {
     "name": "EntityClassDefinition.Paint_Moth_grey_grey_grey",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_grey_grey_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Moth_Metal_Grey_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_metal_grey_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Moth_Navy_Grey_Orange",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_navy_grey_orange.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -10910,6 +11264,12 @@
   {
     "name": "EntityClassDefinition.Paint_Moth_white_grey_orange",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_white_grey_orange.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_Moth_Yellow_Grey_Blue",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_yellow_grey_blue.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -11436,6 +11796,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Perseus_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_perseus_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_Perseus_Blue_Blue_Black",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_perseus_blue_blue_black.json",
     "status": "Flyable",
@@ -11946,6 +12312,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_RAFT_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_RAFT_Grey_LightGrey",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_grey_lightgrey.json",
     "status": "Flyable",
@@ -11972,6 +12344,12 @@
   {
     "name": "EntityClassDefinition.Paint_RAFT_White_Blue_Blue",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_blue.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Paint_RAFT_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -13968,6 +14346,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Paint_Wolf_Yellow_White_Chrome",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_wolf_yellow_white_chrome.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Paint_X1_Black_Black_Orange",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_x1_black_black_orange.json",
     "status": "Flyable",
@@ -14420,6 +14804,12 @@
   {
     "name": "EntityClassDefinition.PersonalStorage_RSI_Constellation_GS",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_constellation_gs.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.PersonalStorage_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -15270,6 +15660,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.QTNK_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.QTNK_ANVL_Lightning_F8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_anvl_lightning_f8.json",
     "status": "Flyable",
@@ -15516,6 +15912,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.QTNK_DRAk_Marauder",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.QTNK_DRAK_Vulture",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_drak_vulture.json",
     "status": "Flyable",
@@ -15536,6 +15938,12 @@
   {
     "name": "EntityClassDefinition.QTNK_ESPR_Talon",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_espr_talon.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.QTNK_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -15882,6 +16290,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.QTNK_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.QTNK_RSI_Hermes",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_rsi_hermes.json",
     "status": "Flyable",
@@ -16098,6 +16512,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.Salvage_Buff_Modifier_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/salvagemodifiers/salvage_buff_modifier_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.Salvage_Buff_Modifier_Moth",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/salvagemodifiers/salvage_buff_modifier_moth.json",
     "status": "Flyable",
@@ -16124,6 +16544,12 @@
   {
     "name": "EntityClassDefinition.Salvage_Buff_Modifier_Vulture",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/salvagemodifiers/salvage_buff_modifier_vulture.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/fillerstation/salvage_fillerstation_screen_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },
@@ -16254,6 +16680,12 @@
     "status_display": "Flyable"
   },
   {
+    "name": "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_gama_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
     "name": "EntityClassDefinition.SalvageFillerStation_MISC_Fortune_Left",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_misc_fortune_left.json",
     "status": "Flyable",
@@ -16298,6 +16730,12 @@
   {
     "name": "EntityClassDefinition.SalvageInternalStorage_DRAK_Vulture",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagemunching/salvageinternalstorage_drak_vulture.json",
+    "status": "Flyable",
+    "status_display": "Flyable"
+  },
+  {
+    "name": "EntityClassDefinition.SalvageInternalStorage_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagemunching/salvageinternalstorage_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable"
   },

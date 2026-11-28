@@ -186,6 +186,12 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defendship.json"
   },
   {
+    "name": "ContractGenerator.InterSec_KillFPS",
+    "record_type": "ContractGenerator",
+    "source_id": "68de6c2f-155c-4b1e-8190-a538a067acdd",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_killfps.json"
+  },
+  {
     "name": "ContractGenerator.InterSec_KillShip",
     "record_type": "ContractGenerator",
     "source_id": "4f2b574e-a045-491d-a761-105dcee4e935",
@@ -208,6 +214,12 @@
     "record_type": "ContractGenerator",
     "source_id": "6955d7e7-8776-4420-97fb-f1713c89e68a",
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_resourcegathering.json"
+  },
+  {
+    "name": "ContractGenerator.Intersec_ShipWaveAttack",
+    "record_type": "ContractGenerator",
+    "source_id": "2bc2c476-6e0b-4cf5-af45-c1bd97046e03",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_shipwaveattack.json"
   },
   {
     "name": "ContractGenerator.InterSec_StationAssault",
@@ -508,16 +520,34 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s1.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S1_mr02",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "04fa9b45-45a6-4dae-a21d-7a865053fccc",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s1_mr02.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S2",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "6cf912b7-6aa4-4be8-81de-58bc03ba67a6",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S2_mr02",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "4394e0c5-8ffc-47aa-be0c-062f3213aa89",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s2_mr02.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S3",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "9fe902be-8b39-4d71-9017-e2fed7b0604c",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S3_mr02",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "06e3f3bc-a75b-4d12-8dd6-fadc0184b88e",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/cannon/bp_craft_behr_lasercannon_s3_mr02.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_BEHR_LaserCannon_S4",
@@ -5134,6 +5164,18 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/pistol/bp_craft_lbco_pistol_energy_01_sunset01.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_lbco_rifle_energy_01_mag",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "f784e808-1962-4751-9abb-a0d681e6a618",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/electron/bp_craft_lbco_rifle_energy_01_mag.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_lbco_rifle_energy_01_mr01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_lbco_rifle_energy_01_mr01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_lbco_sniper_energy_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "9eba6e0e-4ed7-457d-9fd7-4c450ada4be4",
@@ -5524,6 +5566,12 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_arms_01_02_01.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_arms_01_03_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "41f5d2b5-3bbe-42d7-bce6-6c5a4662e51f",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_arms_01_03_01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_core_01_01_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "d4bcbab1-b2e8-432d-9427-9a471eef2aa9",
@@ -5552,6 +5600,12 @@
     "record_type": "CraftingBlueprintRecord",
     "source_id": "e9be9b16-d83b-487e-8ef6-89347734af33",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_02_01.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_core_01_03_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "b356eedd-43f0-4c0e-9797-2a864da94735",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_core_01_03_01.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_helmet_01_01_01",
@@ -5584,6 +5638,12 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_helmet_01_02_01.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_helmet_01_03_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "d5737fc2-fd2e-42d4-8246-76bc624c390e",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_helmet_01_03_01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_legs_01_01_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "42af157a-aa29-4784-88f6-374984d4c4cd",
@@ -5612,6 +5672,12 @@
     "record_type": "CraftingBlueprintRecord",
     "source_id": "4e5d5e15-0b7e-49cd-a01c-fd54d239f984",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_02_01.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_omc_utility_heavy_legs_01_03_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "98ef4a00-9d0b-4504-8246-178440327138",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_omc_utility_heavy_legs_01_03_01.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_outlaw_legacy_armor_heavy_arms_01_01_01",
@@ -7540,6 +7606,18 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_arms_01_01_17.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_arms_01_04_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "b33bdfb5-6d25-4a7a-86f6-fdf6da4362bb",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_arms_01_04_01.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_backpack_01_05_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "62646684-53f5-4ef3-95f8-2022da314aaf",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/combat/heavy/bp_craft_qrt_utility_heavy_backpack_01_05_01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_core_01_01_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "82cb5508-47ad-4cdc-8e8d-1af302c7a3c7",
@@ -7576,6 +7654,12 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_01_17.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_core_01_04_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "f43fcac4-3bb2-4cb4-bd01-2768b585209d",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_core_01_04_01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_helmet_01_01_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "947f8d7f-9101-48e4-b5c4-95bda222c03c",
@@ -7604,6 +7688,12 @@
     "record_type": "CraftingBlueprintRecord",
     "source_id": "75a5706c-6760-4601-ac90-252eaedeb20d",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_01_17.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_helmet_01_04_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "4454b4bc-fc57-4421-a689-cd4ac8599649",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_helmet_01_04_01.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_legs_01_01_01",
@@ -7640,6 +7730,12 @@
     "record_type": "CraftingBlueprintRecord",
     "source_id": "2d5c93b6-edb6-4203-a8b4-5fdff0bf19eb",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_01_17.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_qrt_utility_heavy_legs_01_04_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "61666d7d-06ca-48d2-8dbd-9e245cc129a3",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/engineer/heavy/bp_craft_qrt_utility_heavy_legs_01_04_01.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_RADR_BLTR_S01_Hunter",
@@ -9658,6 +9754,12 @@
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_01_02_01.json"
   },
   {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_vgl_flightsuit_01_03_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "e6234718-dfc7-45c5-968e-c8dd1b390caa",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_01_03_01.json"
+  },
+  {
     "name": "CraftingBlueprintRecord.BP_CRAFT_vgl_flightsuit_helmet_01_02_01",
     "record_type": "CraftingBlueprintRecord",
     "source_id": "ffaa61a2-1c00-4f0a-a855-a06855f9ce6b",
@@ -9710,6 +9812,12 @@
     "record_type": "CraftingBlueprintRecord",
     "source_id": "73ea6995-568d-4bbe-82ce-a981cb20798b",
     "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_10_01.json"
+  },
+  {
+    "name": "CraftingBlueprintRecord.BP_CRAFT_vgl_flightsuit_helmet_01_11_01",
+    "record_type": "CraftingBlueprintRecord",
+    "source_id": "018a29dc-d128-4697-b181-a885c60ee29c",
+    "source_path": "starbreaker/libs/foundry/records/crafting/blueprints/crafting/fpsgear/armour/flightsuit/bp_craft_vgl_flightsuit_helmet_01_11_01.json"
   },
   {
     "name": "CraftingBlueprintRecord.BP_CRAFT_vgl_undersuit_01_01_01",

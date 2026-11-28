@@ -763,6 +763,28 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/hockrowagency/hockrowagency_resourcegathering.json"
   },
   {
+    "mission_id": "contractgenerator_intersec_boardship",
+    "name": "ContractGenerator.InterSec_BoardShip",
+    "record_type": "ContractGenerator",
+    "reward_counts": {},
+    "rewards": {
+      "reward_chance": 1.0
+    },
+    "source_id": "8d81a125-ef3e-42a2-9c71-99a3d7179421",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_boardship.json"
+  },
+  {
+    "mission_id": "contractgenerator_intersec_defenddestructibleentities",
+    "name": "ContractGenerator.InterSec_DefendDestructibleEntities",
+    "record_type": "ContractGenerator",
+    "reward_counts": {},
+    "rewards": {
+      "reward_chance": 1.0
+    },
+    "source_id": "5f632eb9-9f72-4897-935b-93d07303dc97",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defenddestructibleentities.json"
+  },
+  {
     "mission_id": "contractgenerator_intersec_defendship",
     "name": "ContractGenerator.InterSec_DefendShip",
     "record_type": "ContractGenerator",
@@ -772,6 +794,17 @@
     },
     "source_id": "db5a5f97-89b3-4b33-804c-7f944587a6fc",
     "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_defendship.json"
+  },
+  {
+    "mission_id": "contractgenerator_intersec_killfps",
+    "name": "ContractGenerator.InterSec_KillFPS",
+    "record_type": "ContractGenerator",
+    "reward_counts": {},
+    "rewards": {
+      "reward_chance": 0.05
+    },
+    "source_id": "68de6c2f-155c-4b1e-8190-a538a067acdd",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contractgenerator/mercenary_guild/intersecdefensesolutions/intersec_killfps.json"
   },
   {
     "mission_id": "contractgenerator_intersec_killship",
@@ -2526,6 +2559,17 @@
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_courier.json"
   },
   {
+    "mission_id": "contracttemplate_eliminatespecific_lawful",
+    "name": "ContractTemplate.EliminateSpecific_Lawful",
+    "record_type": "ContractTemplate",
+    "reward_counts": {},
+    "rewards": {
+      "reward_chance": 0.05
+    },
+    "source_id": "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful.json"
+  },
+  {
     "mission_id": "contracttemplate_eliminatespecific_lawful_ugf",
     "name": "ContractTemplate.EliminateSpecific_Lawful_UGF",
     "record_type": "ContractTemplate",
@@ -2535,6 +2579,17 @@
     },
     "source_id": "4af5cfef-8b0c-4c35-b17c-c4c0685e7180",
     "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful_ugf.json"
+  },
+  {
+    "mission_id": "contracttemplate_eliminatespecific_lawful_withqt",
+    "name": "ContractTemplate.EliminateSpecific_Lawful_WithQT",
+    "record_type": "ContractTemplate",
+    "reward_counts": {},
+    "rewards": {
+      "reward_chance": 0.05
+    },
+    "source_id": "b5e1f4db-b6aa-4683-b807-0d8984a7de89",
+    "source_path": "starbreaker/libs/foundry/records/contracts/contracttemplates/eliminatespecific_lawful_withqt.json"
   },
   {
     "mission_id": "contracttemplate_eliminatespecific_parentlocation",

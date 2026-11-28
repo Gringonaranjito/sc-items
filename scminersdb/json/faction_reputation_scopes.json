@@ -2996,34 +2996,16 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "27804bcd-eadd-4b75-ad00-ce4fd5450ec8",
-        "rep_per_hour": 4285.71,
+        "rep_per_hour": 8571.43,
         "time_to_complete_minutes": 7.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
       {
-        "amount": -500,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "27804bcd-eadd-4b75-ad00-ce4fd5450ec8",
-        "rep_per_hour": 4285.71,
-        "time_to_complete_minutes": 7.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": 2000,
+        "amount": 4000,
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "539de750-ba46-4986-b4f4-9780c45f6f07",
-        "rep_per_hour": 6666.67,
-        "time_to_complete_minutes": 9.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "539de750-ba46-4986-b4f4-9780c45f6f07",
-        "rep_per_hour": 6666.67,
+        "rep_per_hour": 26666.67,
         "time_to_complete_minutes": 9.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3032,16 +3014,7 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "d925834f-cacf-4445-bf91-cc5fc08cf6f8",
-        "rep_per_hour": 7500.0,
-        "time_to_complete_minutes": 8.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "d925834f-cacf-4445-bf91-cc5fc08cf6f8",
-        "rep_per_hour": 7500.0,
+        "rep_per_hour": 15000.0,
         "time_to_complete_minutes": 8.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3050,7 +3023,7 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "b7e2fdb1-cb2b-4608-ac51-f396d7b62814",
-        "rep_per_hour": 4800.0,
+        "rep_per_hour": 6000.0,
         "time_to_complete_minutes": 5.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3059,16 +3032,7 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "44d85e9e-b93a-4488-9273-61c3445ab4aa",
-        "rep_per_hour": 43636.36,
-        "time_to_complete_minutes": 11.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -8000,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "44d85e9e-b93a-4488-9273-61c3445ab4aa",
-        "rep_per_hour": 43636.36,
+        "rep_per_hour": 87272.73,
         "time_to_complete_minutes": 11.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3077,16 +3041,7 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "8794972a-d90e-4549-8dfb-aaf80592231a",
-        "rep_per_hour": 3000.0,
-        "time_to_complete_minutes": 5.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -250,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "8794972a-d90e-4549-8dfb-aaf80592231a",
-        "rep_per_hour": 3000.0,
+        "rep_per_hour": 6000.0,
         "time_to_complete_minutes": 5.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3095,16 +3050,7 @@
         "location": "Nyx",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "44616d84-c549-4c9f-b967-573b035c3c3e",
-        "rep_per_hour": 24000.0,
-        "time_to_complete_minutes": 10.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -4000,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "44616d84-c549-4c9f-b967-573b035c3c3e",
-        "rep_per_hour": 24000.0,
+        "rep_per_hour": 48000.0,
         "time_to_complete_minutes": 10.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3113,34 +3059,16 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "bb5e147c-430f-43de-a73e-68b689bab9c8",
-        "rep_per_hour": 4285.71,
+        "rep_per_hour": 8571.43,
         "time_to_complete_minutes": 7.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
       {
-        "amount": -500,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "bb5e147c-430f-43de-a73e-68b689bab9c8",
-        "rep_per_hour": 4285.71,
-        "time_to_complete_minutes": 7.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": 2000,
+        "amount": 4000,
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "0c730cbd-e7f5-4369-8fc8-fac8067ba9be",
-        "rep_per_hour": 6666.67,
-        "time_to_complete_minutes": 9.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "0c730cbd-e7f5-4369-8fc8-fac8067ba9be",
-        "rep_per_hour": 6666.67,
+        "rep_per_hour": 26666.67,
         "time_to_complete_minutes": 9.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3149,16 +3077,7 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "624f373a-3ddd-4215-937c-fc2a03397192",
-        "rep_per_hour": 7500.0,
-        "time_to_complete_minutes": 8.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "624f373a-3ddd-4215-937c-fc2a03397192",
-        "rep_per_hour": 7500.0,
+        "rep_per_hour": 15000.0,
         "time_to_complete_minutes": 8.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3167,7 +3086,7 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "516e0b36-ee18-4ddf-b1d4-f302437682f1",
-        "rep_per_hour": 4800.0,
+        "rep_per_hour": 6000.0,
         "time_to_complete_minutes": 5.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3176,16 +3095,7 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "e0deb260-eeca-4a1a-b0cb-d88ca089522c",
-        "rep_per_hour": 3000.0,
-        "time_to_complete_minutes": 5.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -250,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "e0deb260-eeca-4a1a-b0cb-d88ca089522c",
-        "rep_per_hour": 3000.0,
+        "rep_per_hour": 6000.0,
         "time_to_complete_minutes": 5.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3194,34 +3104,16 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "4f254b3d-f762-4c9a-be31-5786317805b3",
-        "rep_per_hour": 3488.37,
+        "rep_per_hour": 6976.74,
         "time_to_complete_minutes": 8.6,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
       {
-        "amount": -500,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "4f254b3d-f762-4c9a-be31-5786317805b3",
-        "rep_per_hour": 3488.37,
-        "time_to_complete_minutes": 8.6,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": 2000,
+        "amount": 4000,
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "41e5920d-020e-4a73-a37f-b4ba95922ea3",
-        "rep_per_hour": 7058.82,
-        "time_to_complete_minutes": 8.5,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "41e5920d-020e-4a73-a37f-b4ba95922ea3",
-        "rep_per_hour": 7058.82,
+        "rep_per_hour": 28235.29,
         "time_to_complete_minutes": 8.5,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3230,16 +3122,7 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "aa1ed093-a478-4eab-9d2b-1063d7fd8601",
-        "rep_per_hour": 7500.0,
-        "time_to_complete_minutes": 8.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -1000,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "aa1ed093-a478-4eab-9d2b-1063d7fd8601",
-        "rep_per_hour": 7500.0,
+        "rep_per_hour": 15000.0,
         "time_to_complete_minutes": 8.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3248,7 +3131,7 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "ff797e2e-ce15-4b8d-8098-7ecafdc23a19",
-        "rep_per_hour": 2526.32,
+        "rep_per_hour": 3157.89,
         "time_to_complete_minutes": 9.5,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3257,16 +3140,7 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "9c3a0eb4-de92-4d96-bac6-e1c48d2160a9",
-        "rep_per_hour": 43636.36,
-        "time_to_complete_minutes": 11.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -8000,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "9c3a0eb4-de92-4d96-bac6-e1c48d2160a9",
-        "rep_per_hour": 43636.36,
+        "rep_per_hour": 87272.73,
         "time_to_complete_minutes": 11.0,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3275,16 +3149,7 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "ea15b45a-acfa-4ac0-995b-6a7194d0697b",
-        "rep_per_hour": 1578.95,
-        "time_to_complete_minutes": 9.5,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -250,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "ea15b45a-acfa-4ac0-995b-6a7194d0697b",
-        "rep_per_hour": 1578.95,
+        "rep_per_hour": 3157.89,
         "time_to_complete_minutes": 9.5,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3293,16 +3158,7 @@
         "location": "Stanton1",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "212ee743-03a1-48cd-93ed-85dd427f17a9",
-        "rep_per_hour": 25806.45,
-        "time_to_complete_minutes": 9.3,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -4000,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "212ee743-03a1-48cd-93ed-85dd427f17a9",
-        "rep_per_hour": 25806.45,
+        "rep_per_hour": 51612.9,
         "time_to_complete_minutes": 9.3,
         "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
       },
@@ -3311,16 +3167,7 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "8a5bb688-3517-4ffe-9f67-65617b1cbf0b",
-        "rep_per_hour": 24000.0,
-        "time_to_complete_minutes": 10.0,
-        "title": "Verified Bounty: [TARGET NAME] | HeadHunters | [DANGER]"
-      },
-      {
-        "amount": -4000,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "8a5bb688-3517-4ffe-9f67-65617b1cbf0b",
-        "rep_per_hour": 24000.0,
+        "rep_per_hour": 48000.0,
         "time_to_complete_minutes": 10.0,
         "title": "Verified Bounty: [TARGET NAME] | HeadHunters | [DANGER]"
       },
@@ -3329,16 +3176,7 @@
         "location": "Regiona",
         "mission_giver": "Bountyhunterguild",
         "mission_id": "764b9fb9-c2c1-4475-b76e-772011514542",
-        "rep_per_hour": 43636.36,
-        "time_to_complete_minutes": 11.0,
-        "title": "Verified Bounty: [TARGET NAME] | XenoThreat | [DANGER]"
-      },
-      {
-        "amount": -8000,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "764b9fb9-c2c1-4475-b76e-772011514542",
-        "rep_per_hour": 43636.36,
+        "rep_per_hour": 87272.73,
         "time_to_complete_minutes": 11.0,
         "title": "Verified Bounty: [TARGET NAME] | XenoThreat | [DANGER]"
       }
@@ -3410,33 +3248,6 @@
     "faction": "Lawful Northrockservicegroup",
     "initial_reputation": 0,
     "mission_contributors": [
-      {
-        "amount": -100,
-        "location": "Nyx",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "b7e2fdb1-cb2b-4608-ac51-f396d7b62814",
-        "rep_per_hour": 4800.0,
-        "time_to_complete_minutes": 5.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -100,
-        "location": "Regiona",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "516e0b36-ee18-4ddf-b1d4-f302437682f1",
-        "rep_per_hour": 4800.0,
-        "time_to_complete_minutes": 5.0,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
-      {
-        "amount": -100,
-        "location": "Stanton1",
-        "mission_giver": "Bountyhunterguild",
-        "mission_id": "ff797e2e-ce15-4b8d-8098-7ecafdc23a19",
-        "rep_per_hour": 2526.32,
-        "time_to_complete_minutes": 9.5,
-        "title": "Verified Bounty: [TARGET NAME] | [DANGER]"
-      },
       {
         "amount": 8000,
         "location": "",
@@ -20042,8 +19853,8 @@
         "location": "Nyx",
         "mission_giver": "Intersecdefensesolutions",
         "mission_id": "1c9a3435-06c4-4612-a510-08361ffb2c61",
-        "rep_per_hour": 352.94,
-        "time_to_complete_minutes": 51.0,
+        "rep_per_hour": 450.0,
+        "time_to_complete_minutes": 40.0,
         "title": "Eradicate UEE Threat: [TARGET NAME]"
       },
       {
@@ -20054,6 +19865,105 @@
         "rep_per_hour": 450.0,
         "time_to_complete_minutes": 40.0,
         "title": "Handle Vanduul Attack on Ship"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "090ce95e-08fc-4288-bb1d-eb855ccff52b",
+        "rep_per_hour": 900.0,
+        "time_to_complete_minutes": 20.0,
+        "title": "Intersec 3 Way Title Hard 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "745884a9-e99a-499c-bb8c-1c359207e590",
+        "rep_per_hour": 375.0,
+        "time_to_complete_minutes": 48.0,
+        "title": "Intersec 3 Way Title Super 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "79741482-555e-4e17-b6cf-c08268cd89d7",
+        "rep_per_hour": 500.0,
+        "time_to_complete_minutes": 36.0,
+        "title": "Intersec 3 Way Title Very Hard 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "e7bc7028-6275-4a3a-8fca-706ffa20e546",
+        "rep_per_hour": 1800.0,
+        "time_to_complete_minutes": 10.0,
+        "title": "Intersec Board Ship Shattered Blade Title 001"
+      },
+      {
+        "amount": 150,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "4c391efe-5591-404b-8da9-45a32c6e483a",
+        "rep_per_hour": 450.0,
+        "time_to_complete_minutes": 20.0,
+        "title": "Intersec Elim Aux Shattered Blade Med Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "a81a232c-2cfa-4273-a147-6d987539fadd",
+        "rep_per_hour": 400.0,
+        "time_to_complete_minutes": 45.0,
+        "title": "Intersec Ship Wave Attack Draw Out Boss H Van Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "22afc3c3-5a36-4da9-8877-5d1b717622b5",
+        "rep_per_hour": 92.31,
+        "time_to_complete_minutes": 195.0,
+        "title": "Intersec Ship Wave Attack Draw Out Boss S Van Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "b4570e85-55f9-4723-bf40-c01fe7aa3be2",
+        "rep_per_hour": 125.0,
+        "time_to_complete_minutes": 144.0,
+        "title": "Intersec Ship Wave Attack Draw Out Boss Vh Van Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "429623f3-d500-4797-a071-0d2bee1299e6",
+        "rep_per_hour": 900.0,
+        "time_to_complete_minutes": 20.0,
+        "title": "Intersec Ship Wave Attack H Van Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "8bd22dab-578e-4673-9aa2-01b8ea6a30ba",
+        "rep_per_hour": 375.0,
+        "time_to_complete_minutes": 48.0,
+        "title": "Intersec Ship Wave Attack S Van Title 001"
+      },
+      {
+        "amount": 300,
+        "location": "Nyx",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "30794445-0de4-4e9d-9cee-db908a0b34e0",
+        "rep_per_hour": 500.0,
+        "time_to_complete_minutes": 36.0,
+        "title": "Intersec Ship Wave Attack Vh Van Title 001"
       },
       {
         "amount": 150,
@@ -20156,6 +20066,15 @@
       },
       {
         "amount": 200,
+        "location": "Stanton",
+        "mission_giver": "Intersecdefensesolutions",
+        "mission_id": "b3956ae1-de0c-4c09-8364-0b7389836548",
+        "rep_per_hour": 250.0,
+        "time_to_complete_minutes": 48.0,
+        "title": "Stop Gang From Destroying [OBJECTS]"
+      },
+      {
+        "amount": 200,
         "location": "Nyxsolarsystem",
         "mission_giver": "Intersecdefensesolutions",
         "mission_id": "5cc2e2ad-cd00-47b4-bfeb-7d9588ffc501",
@@ -20177,8 +20096,8 @@
         "location": "Nyx",
         "mission_giver": "Intersecdefensesolutions",
         "mission_id": "82bbea18-d52b-48bb-b537-9c072f29e283",
-        "rep_per_hour": 357.14,
-        "time_to_complete_minutes": 42.0,
+        "rep_per_hour": 394.74,
+        "time_to_complete_minutes": 38.0,
         "title": "Terminate UEE Threat: [TARGET NAME]"
       },
       {
@@ -25339,7 +25258,7 @@
         "title": "Strategic Salvage Reserve – Small Resupply"
       }
     ],
-    "reputation_ceiling": 95250,
+    "reputation_ceiling": 95251,
     "scope_name": "Standing",
     "source_path": "libs/foundry/records/reputation/scopes/factionreputationscope.json",
     "standings": [

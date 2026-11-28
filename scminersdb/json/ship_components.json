@@ -8,7 +8,7 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_spirit_a1.json"
   },
   {
-    "component_name": "@item_NameMRCK_S03_BEHR_Single_S03",
+    "component_name": "@item_NameBMBRCK_S10_CRUS_Dual_S10_Left",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
     "port": null,
@@ -20,8 +20,40 @@
     "component_type": "SCItemPurchasableParams",
     "count": 1,
     "port": null,
+    "ship_name": "EntityClassDefinition.BMBRCK_CRUS_STARL_Left",
+    "source_path": "starbreaker_test/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_left.json"
+  },
+  {
+    "component_name": "@item_NameBMBRCK_S10_CRUS_Dual_S10_Right",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
     "ship_name": "EntityClassDefinition.BMBRCK_CRUS_STARL_Right",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_right.json"
+  },
+  {
+    "component_name": "@item_NameMRCK_S03_BEHR_Single_S03",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.BMBRCK_CRUS_STARL_Right",
+    "source_path": "starbreaker_test/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_right.json"
+  },
+  {
+    "component_name": "@item_NameBMBRCK_S10_CRUS_30_S03_Left",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Left",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_left.json"
+  },
+  {
+    "component_name": "@item_NameBMBRCK_S10_CRUS_30_S03_Right",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Right",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_right.json"
   },
   {
     "component_name": "@item_NameAEGS_Eclipse_BombRack_S03",
@@ -118,6 +150,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Cargo_ShipMining_Pod_Golem_BTGL",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_golem_btgl.json"
+  },
+  {
+    "component_name": "@LOC_EMPTY",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Cargo_ShipMining_Pod_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_hyun.json"
   },
   {
     "component_name": "@item_Mining_MiningSack_ARGO_Name",
@@ -526,6 +566,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Controller_Flight_ANVL_Hurricane",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_hurricane.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator.json"
   },
   {
     "component_name": "@LOC_PLACEHOLDER",
@@ -948,6 +996,14 @@
     "component_type": "SCItemPurchasableParams",
     "count": 1,
     "port": null,
+    "ship_name": "EntityClassDefinition.Controller_Flight_DRAK_Marauder",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_marauder.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
     "ship_name": "EntityClassDefinition.Controller_Flight_DRAK_Pitbull",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_pitbull.json"
   },
@@ -990,6 +1046,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Controller_Flight_ESPR_Talon_Shrike",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_espr_talon_shrike.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Controller_Flight_GAMA_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_gama_hyun.json"
   },
   {
     "component_name": "@LOC_PLACEHOLDER",
@@ -1630,6 +1694,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Controller_Flight_RSI_Constellation_Taurus_GS",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_constellation_taurus_gs.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Controller_Flight_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_galaxy.json"
   },
   {
     "component_name": "@LOC_PLACEHOLDER",
@@ -2510,6 +2582,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.COOL_WCPR_S03_Kragen_SCItem",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s03_kragen_scitem.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Drak_Marauder_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/drak_marauder_template.json"
   },
   {
     "component_name": "@item_fuelnozzle_GRIN_Fast_Name",
@@ -3928,6 +4008,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/rsi/mrck_s05_drak_ironclad_torpedo_silo_r.json"
   },
   {
+    "component_name": "@item_NameMRCK_S05_BEHR_Octo_S02",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.MRCK_S05_GAMA_Hyun_Octo_S02",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_gama_hyun_octo_s02.json"
+  },
+  {
     "component_name": "@item_NameMRCK_S05_MISC_Freelancer_MIS",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -4038,6 +4126,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.MRCK_S05_RSI_Constellation_GS_Right",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/rsi/mrck_s05_rsi_constellation_gs_right.json"
+  },
+  {
+    "component_name": "@item_NameMRCK_S05_BEHR_Octo_S02",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.MRCK_S05_RSI_Galaxy",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_rsi_galaxy.json"
   },
   {
     "component_name": "@LOC_EMPTY",
@@ -5568,6 +5664,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_green_green_bronze.json"
   },
   {
+    "component_name": "@item_NameAuroraMK2_Paint_Green_Green_Red",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Aurora_Mk2_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_green_green_red.json"
+  },
+  {
     "component_name": "@item_NameAurora_Mk2_Paint_Pink_Green_Purple",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -5606,6 +5710,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Aurora_Mk2_Template",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_template.json"
+  },
+  {
+    "component_name": "@item_NameAuroraMK2_Paint_White_Blue_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Aurora_Mk2_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_white_blue_white.json"
   },
   {
     "component_name": "@item_NameAurora_Mk2_Paint_White_Blue_Yellow",
@@ -6464,6 +6576,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_corsair_black_grey_red_pirate_skull.json"
   },
   {
+    "component_name": "@item_NameCorsair_Paint_Black_White_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Corsair_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_corsair_black_white_gold.json"
+  },
+  {
     "component_name": "@item_NameCorsair_Paint_Green_Black",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -6968,6 +7088,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_alienweek_platinum_silver_purple_mosaic.json"
   },
   {
+    "component_name": "@item_NameDefender_Paint_Green_Green_Red",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Defender_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_green_green_red.json"
+  },
+  {
     "component_name": "@item_NameDefender_Paint_IAE2951_Blue_Black",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -7006,6 +7134,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Defender_Template",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_template.json"
+  },
+  {
+    "component_name": "@item_NameDefender_Paint_White_Blue_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Defender_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_white_blue_white.json"
   },
   {
     "component_name": "@item_NameDragonfly_Paint_Citcon2953_Beige_Tan_Beige",
@@ -7086,6 +7222,38 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Dragonfly_Yellow",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_dragonfly_yellow.json"
+  },
+  {
+    "component_name": "@item_NameMarauder_paint_black_black_gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Drak_Marauder_black_black_gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_black_black_gold.json"
+  },
+  {
+    "component_name": "@item_NameMarauder_paint_blue_blue_yellow",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Drak_Marauder_blue_blue_yellow",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_blue_blue_yellow.json"
+  },
+  {
+    "component_name": "@item_NameMarauder_paint_red_grey_black",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Drak_Marauder_red_grey_black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_red_grey_black.json"
+  },
+  {
+    "component_name": "@item_NameMarauder_paint_yellow_black_grey",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Drak_Marauder_yellow_black_grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_yellow_black_grey.json"
   },
   {
     "component_name": "@item_NameEclipse_Paint_BIS2950",
@@ -7430,6 +7598,70 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_FuryLX_White_Blue_Grey",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_furylx_white_blue_grey.json"
+  },
+  {
+    "component_name": "@item_NameGalaxy_Paint_Black_Black_Orange",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Black_Black_Orange",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_black_orange.json"
+  },
+  {
+    "component_name": "@item_NameGalaxy_Paint_Black_Red_Red",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Black_Red_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_red_red.json"
+  },
+  {
+    "component_name": "@item_NamePaint_Galaxy_Blue_Blue_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_gold.json"
+  },
+  {
+    "component_name": "@item_NamePaint_Galaxy_Blue_Blue_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_white.json"
+  },
+  {
+    "component_name": "@item_NamePaint_Galaxy_Blue_Orange_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Blue_Orange_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_orange_white.json"
+  },
+  {
+    "component_name": "@item_NamePaint_Galaxy_Blue_White_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Blue_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_white_gold.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_template.json"
+  },
+  {
+    "component_name": "@item_NamePaint_Galaxy_White_Black_Brown",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Galaxy_White_Black_Brown",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_white_black_brown.json"
   },
   {
     "component_name": "@item_NameGladiator_Paint_BIS2955_Orange_Black_Orange",
@@ -8496,6 +8728,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_fleetweek_tan_green_tigerstripe.json"
   },
   {
+    "component_name": "@item_NameHurricane_Paint_Green_Green_Red",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hurricane_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_green_green_red.json"
+  },
+  {
     "component_name": "@item_NameHurricane_Paint_IAE2950_Grey_Blue",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -8518,6 +8758,46 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Hurricane_microTech_Security",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_microtech_security.json"
+  },
+  {
+    "component_name": "@item_NameHurricane_Paint_White_Blue_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hurricane_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_white_blue_white.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hyun_Black_Black_Black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_black_black_black.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hyun_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_blue_gold.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hyun_Pink_Purple_Black",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_pink_purple_black.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Hyun_White_Grey_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_white_grey_gold.json"
   },
   {
     "component_name": "@item_NameIdris_Paint_Beige_Beige_Black_Shark",
@@ -8720,6 +9000,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_ironclad_black_black_silver.json"
   },
   {
+    "component_name": "@item_NameIronclad_Paint_Black_White_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Ironclad_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_ironclad_black_white_gold.json"
+  },
+  {
     "component_name": "@item_NameIronclad_cream_silver_silver",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -8790,6 +9078,54 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_L22_Wolf_White_Grey_White_Spots",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_l22_wolf_white_grey_white_spots.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_Black_Black_Yellow_Stripe",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_black_black_yellow_stripe.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_Copper_Copper_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_copper_copper_grey.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_Green_Grey_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_green_grey_red.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_Template",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_template.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_White_Black_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_black_grey.json"
+  },
+  {
+    "component_name": "@LOC_PLACEHOLDER",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Liberator_White_Red_Red_Wings",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_red_red_wings.json"
   },
   {
     "component_name": "@item_NameLightning_F8C_Paint_BIS2954",
@@ -8936,6 +9272,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_m80_black_gold_gold.json"
   },
   {
+    "component_name": "@item_NameM80_Paint_Black_White_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_M80_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_m80_black_white_gold.json"
+  },
+  {
     "component_name": "@item_NameM80_Paint_red_black_blue",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -9054,6 +9398,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Meteor_Blue_Black_Red_Metal",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_black_red_metal.json"
+  },
+  {
+    "component_name": "@item_NameMeteor_Paint_Blue_Blue_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Meteor_Blue_Blue_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_blue_gold.json"
   },
   {
     "component_name": "@LOC_PLACEHOLDER",
@@ -9176,6 +9528,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_blue_grey_green.json"
   },
   {
+    "component_name": "@item_NameMoth_Paint_Green_Grey_Blue",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Moth_Green_Grey_Blue",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_green_grey_blue.json"
+  },
+  {
     "component_name": "@item_NameMoth_Paint_Green_Grey_Orange",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -9190,6 +9550,22 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Moth_grey_grey_grey",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_grey_grey_grey.json"
+  },
+  {
+    "component_name": "@item_NameMoth_Paint_Metal_Grey_Grey",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Moth_Metal_Grey_Grey",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_metal_grey_grey.json"
+  },
+  {
+    "component_name": "@item_NameMoth_Paint_Navy_Grey_Orange",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Moth_Navy_Grey_Orange",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_navy_grey_orange.json"
   },
   {
     "component_name": "@item_NameMoth_Paint_Orange_Grey_Black",
@@ -9214,6 +9590,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_Moth_white_grey_orange",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_white_grey_orange.json"
+  },
+  {
+    "component_name": "@item_NameMoth_Paint_Yellow_Grey_Blue",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Moth_Yellow_Grey_Blue",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_yellow_grey_blue.json"
   },
   {
     "component_name": "@item_NameMPUV_1T_Paint_Lightgrey_Grey",
@@ -9912,6 +10296,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_perseus_black_grey_white.json"
   },
   {
+    "component_name": "@item_NamePerseus_Paint_Black_White_Gold",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Perseus_Black_White_Gold",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_perseus_black_white_gold.json"
+  },
+  {
     "component_name": "@item_NamePerseus_Paint_blue_blue_black",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -10592,6 +10984,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_gobling_m_white_blue.json"
   },
   {
+    "component_name": "@item_NameRaft_Paint_Green_Green_Red",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_RAFT_Green_Green_Red",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_green_green_red.json"
+  },
+  {
     "component_name": "@item_NameRaft_Paint_Grey_LightGrey",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -10630,6 +11030,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.Paint_RAFT_White_Blue_Blue",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_blue.json"
+  },
+  {
+    "component_name": "@item_NameRaft_Paint_White_Blue_White",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_RAFT_White_Blue_White",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_white.json"
   },
   {
     "component_name": "@item_NameRailen_Paint_Black_Black_Black_Stencil_1",
@@ -13288,6 +13696,14 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_wolf_red_grey_blue.json"
   },
   {
+    "component_name": "@item_NameWolf_Paint_Black_Black_Red_Camo",
+    "component_type": "SCItemPurchasableParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Paint_Wolf_Yellow_White_Chrome",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_wolf_yellow_white_chrome.json"
+  },
+  {
     "component_name": "@item_NameX1_Paint_Black_Black_Orange",
     "component_type": "SCItemPurchasableParams",
     "count": 1,
@@ -14062,6 +14478,14 @@
     "port": null,
     "ship_name": "EntityClassDefinition.QED_WETK_S03_Reynie",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/quantumenforcementdevice/qed_wetk_s03_reynie.json"
+  },
+  {
+    "component_name": "myArray",
+    "component_type": "UserArraysComponentParams",
+    "count": 1,
+    "port": null,
+    "ship_name": "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/fillerstation/salvage_fillerstation_screen_hyun.json"
   },
   {
     "component_name": "myArray",

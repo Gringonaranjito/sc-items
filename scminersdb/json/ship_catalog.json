@@ -697,6 +697,18 @@
   {
     "manufacturer": "Anvl",
     "mass": false,
+    "name": "EntityClassDefinition.ARMR_ANVL_Liberator",
+    "record_type": "EntityClassDefinition",
+    "size": 5,
+    "source_id": "1070474e-9ec1-4d51-955c-915c4c9b6aca",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "manufacturer": "Anvl",
+    "mass": false,
     "name": "EntityClassDefinition.ARMR_ANVL_Lightning_F8",
     "record_type": "EntityClassDefinition",
     "size": 1,
@@ -1276,6 +1288,18 @@
   {
     "manufacturer": "Drak",
     "mass": false,
+    "name": "EntityClassDefinition.ARMR_DRAK_marauder",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "e42c6146-6a57-40a8-a2b2-4b0a2b49a76d",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "manufacturer": "Drak",
+    "mass": false,
     "name": "EntityClassDefinition.ARMR_DRAK_Mule",
     "record_type": "EntityClassDefinition",
     "size": 1,
@@ -1370,6 +1394,17 @@
   },
   {
     "mass": false,
+    "name": "EntityClassDefinition.ARMR_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "57379827-afe4-4c52-877d-43484f26b749",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_gama_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "mass": false,
     "name": "EntityClassDefinition.ARMR_GAMA_Railen",
     "record_type": "EntityClassDefinition",
     "size": 1,
@@ -1456,6 +1491,18 @@
     "size": 1,
     "source_id": "dc878cca-7e93-4530-9f71-aeed4a13ffb8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_grin_mtc.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "manufacturer": "Grin",
+    "mass": false,
+    "name": "EntityClassDefinition.ARMR_GRIN_PTV",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "7d6d82e1-ce7b-47b4-bec0-a826969cc501",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_grin_ptv.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -2350,6 +2397,18 @@
   {
     "manufacturer": "Rsi",
     "mass": false,
+    "name": "EntityClassDefinition.ARMR_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "3eaf6a35-2cdd-4a75-b172-22d680112639",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/armor/armr_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "manufacturer": "Rsi",
+    "mass": false,
     "name": "EntityClassDefinition.ARMR_RSI_Hermes",
     "record_type": "EntityClassDefinition",
     "size": 1,
@@ -2878,6 +2937,12 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameBMBRCK_S10_CRUS_Dual_S10_Left",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      },
+      {
+        "count": 1,
         "name": "@item_NameMRCK_S03_BEHR_Single_S03",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -2907,6 +2972,12 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameBMBRCK_S10_CRUS_Dual_S10_Right",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      },
+      {
+        "count": 1,
         "name": "@item_NameMRCK_S03_BEHR_Single_S03",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -2923,6 +2994,64 @@
     "size": 10,
     "source_id": "8352da44-4b63-4a4b-8397-734dfb11698b",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_right.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameBMBRCK_S10_CRUS_30_S03_Left",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": -1.0
+    },
+    "has_components": true,
+    "manufacturer": "Behr",
+    "mass": false,
+    "name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Left",
+    "record_type": "EntityClassDefinition",
+    "size": 10,
+    "source_id": "f5947322-f3aa-4a79-b2d2-5d29a342699b",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_left.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameBMBRCK_S10_CRUS_30_S03_Right",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": -1.0
+    },
+    "has_components": true,
+    "manufacturer": "Behr",
+    "mass": false,
+    "name": "EntityClassDefinition.BMBRCK_CRUS_STARL_S03_Right",
+    "record_type": "EntityClassDefinition",
+    "size": 10,
+    "source_id": "4d81cb3e-3b87-436e-a036-45bee557b4bf",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/bombcompartments/crus/bmbrck_crus_starl_s03_right.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable",
@@ -3317,6 +3446,32 @@
     "size": 1,
     "source_id": "b0e33855-c5ae-4267-9aea-c64eee0897b6",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_golem_btgl.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 8.0,
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_EMPTY",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Gama",
+    "mass": false,
+    "name": "EntityClassDefinition.Cargo_ShipMining_Pod_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
+    "size": 1,
+    "source_id": "66846745-4076-4387-99e3-68517de132aa",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningpods/cargo_shipmining_pod_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -4966,6 +5121,35 @@
     },
     "has_components": true,
     "mass": false,
+    "name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator",
+    "purchase_price": 1.0,
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "WingLeft",
+      "WingRight"
+    ],
+    "size": 1,
+    "source_id": "7ae0ffd5-2766-4ea8-a2d0-0fd926f2e6e9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": 30.0
+    },
+    "has_components": true,
+    "mass": false,
     "name": "EntityClassDefinition.Controller_Flight_ANVL_Lightning_F8",
     "purchase_price": 1.0,
     "record_type": "EntityClassDefinition",
@@ -6530,6 +6714,37 @@
     },
     "has_components": true,
     "mass": false,
+    "name": "EntityClassDefinition.Controller_Flight_DRAK_Marauder",
+    "purchase_price": 1.0,
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "Wing_Left",
+      "Wing_Right",
+      "tailFlap_left",
+      "tailFlap_right"
+    ],
+    "size": 1,
+    "source_id": "2abc38ed-3985-42fb-81ee-012a67e7fcc8",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": 30.0
+    },
+    "has_components": true,
+    "mass": false,
     "name": "EntityClassDefinition.Controller_Flight_DRAK_Pitbull",
     "purchase_price": 1.0,
     "record_type": "EntityClassDefinition",
@@ -6694,6 +6909,36 @@
     "size": 1,
     "source_id": "6c5e6aae-0357-42ae-95d2-027609962ead",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_espr_talon_shrike.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": 30.0
+    },
+    "has_components": true,
+    "mass": false,
+    "name": "EntityClassDefinition.Controller_Flight_GAMA_Hyun",
+    "purchase_price": 1.0,
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "WingLeft",
+      "WingRight",
+      "Tail"
+    ],
+    "size": 1,
+    "source_id": "a5d2ffa6-f49b-46fc-9912-68f47b8331ca",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -8945,6 +9190,38 @@
       "height": 30.0
     },
     "has_components": true,
+    "manufacturer": "Rsi",
+    "mass": false,
+    "name": "EntityClassDefinition.Controller_Flight_RSI_Galaxy",
+    "purchase_price": 1.0,
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "Wing_Left_Geo",
+      "Wing_Right_Geo",
+      "Tail_Fin_Left_Lower",
+      "Tail_Fin_Right_Lower"
+    ],
+    "size": 1,
+    "source_id": "9faef5f2-2193-4f83-bf4a-fb9f4d244383",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": 30.0
+    },
+    "has_components": true,
     "mass": false,
     "name": "EntityClassDefinition.Controller_Flight_RSI_Hermes",
     "purchase_price": 1.0,
@@ -9953,6 +10230,18 @@
     "size": 1,
     "source_id": "56157788-054f-4994-b840-062c638023f9",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_salvage_drak_vulture.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": "EjectCargoBox",
+    "mass": false,
+    "name": "EntityClassDefinition.Controller_Salvage_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "ed111594-aa97-45fc-aae1-3df09c5da461",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_salvage_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -12538,6 +12827,27 @@
     ]
   },
   {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "mass": false,
+    "name": "EntityClassDefinition.Drak_Marauder_Template",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "1cd6e5e1-57e4-464d-9260-706a11f13100",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/drak_marauder_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "dimensions": {
       "height": -1.0
     },
@@ -13714,6 +14024,25 @@
     "status_label": "Flyable"
   },
   {
+    "dimensions": {
+      "height": -1.0
+    },
+    "manufacturer": "Gama",
+    "mass": false,
+    "name": "EntityClassDefinition.GAMA_Hyun_Mining_Arm",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "4c506b1f-1ea0-433f-a6da-6547c9faacd1",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/mining/miningarm/gama_hyun_mining_arm.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
     "component_count": 1,
     "components": [
       {
@@ -14480,6 +14809,19 @@
     "status_label": "Flyable"
   },
   {
+    "cargo": 53.2,
+    "manufacturer": "Anvl",
+    "mass": false,
+    "name": "EntityClassDefinition.HTNK_ANVL_Liberator",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "b5efd60a-786a-459d-8e6f-fb8d0fc8808e",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "cargo": 3.9,
     "mass": false,
     "name": "EntityClassDefinition.HTNK_ANVL_Lightning_F8",
@@ -15022,6 +15364,18 @@
     "status_label": "Flyable"
   },
   {
+    "cargo": 3.2,
+    "mass": false,
+    "name": "EntityClassDefinition.HTNK_DRAK_Marauder",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "1cd49562-c41f-4842-8c9b-7b0cdbd03181",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "cargo": 0.5,
     "mass": false,
     "name": "EntityClassDefinition.HTNK_DRAK_Pitbull",
@@ -15077,6 +15431,18 @@
     "size": 1,
     "source_id": "36831d5c-7d1c-4e18-bf58-3d2b2b582cf8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_espr_talon.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 10.7,
+    "mass": false,
+    "name": "EntityClassDefinition.HTNK_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "141e5e0f-1adf-4f01-83f0-df5676e485fb",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -15902,7 +16268,7 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 46.8,
+    "cargo": 32.0,
     "mass": false,
     "name": "EntityClassDefinition.HTNK_RSI_Constellation_Mk5_Centaurus",
     "record_type": "EntityClassDefinition",
@@ -15945,6 +16311,19 @@
     "size": 1,
     "source_id": "2c50ea75-5048-4b9d-b495-fe21326719c4",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_rsi_constellation_taurus_gs.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 56.4,
+    "manufacturer": "Rsi",
+    "mass": false,
+    "name": "EntityClassDefinition.HTNK_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "size": 3,
+    "source_id": "47d2b9de-77b0-46c5-ae3a-c68898e82c25",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/htnk_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -16580,6 +16959,18 @@
     "status_label": "Flyable"
   },
   {
+    "manufacturer": "Anvl",
+    "mass": false,
+    "name": "EntityClassDefinition.INTK_ANVL_Liberator",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "8b4fc549-d770-4303-b499-8d9d3bdd51a8",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "mass": false,
     "name": "EntityClassDefinition.INTK_ANVL_Lightning_F8",
     "record_type": "EntityClassDefinition",
@@ -17094,6 +17485,17 @@
     "size": 1,
     "source_id": "782a6080-8b14-4731-b829-c784c85f9637",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_fuelintake_gama_tyilui.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "mass": false,
+    "name": "EntityClassDefinition.INTK_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "67d3f692-6ff5-48e3-8169-b5d880e6e49c",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -17711,6 +18113,18 @@
     "size": 1,
     "source_id": "70ef3468-764d-4a29-a11a-72321eac8a81",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_rsi_constellation_taurus_gs.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "manufacturer": "Rsi",
+    "mass": false,
+    "name": "EntityClassDefinition.INTK_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "160fb4e7-643c-48fe-b85c-ee58a63263e9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fuel_intakes/intk_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -19590,6 +20004,9 @@
     "mass": false,
     "name": "EntityClassDefinition.MISC_Fortune_Salvage_Monitor",
     "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
     "rental_price": 0.0,
     "size": 1,
     "source_id": "8306db02-ce5b-4019-99df-ed67ef2b5b84",
@@ -22252,6 +22669,35 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameMRCK_S05_BEHR_Octo_S02",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": -1.0
+    },
+    "has_components": true,
+    "manufacturer": "Gama",
+    "mass": false,
+    "name": "EntityClassDefinition.MRCK_S05_GAMA_Hyun_Octo_S02",
+    "record_type": "EntityClassDefinition",
+    "size": 5,
+    "source_id": "fef1982a-c28d-490f-b4e3-01bb849cb049",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_gama_hyun_octo_s02.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameMRCK_S05_MISC_Freelancer_MIS",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -22645,6 +23091,35 @@
     "size": 5,
     "source_id": "f5fa6fad-3821-4c2c-9d9d-cca46bfc51df",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/rsi/mrck_s05_rsi_constellation_gs_right.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMRCK_S05_BEHR_Octo_S02",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "dimensions": {
+      "height": -1.0
+    },
+    "has_components": true,
+    "manufacturer": "Rsi",
+    "mass": false,
+    "name": "EntityClassDefinition.MRCK_S05_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "size": 5,
+    "source_id": "ed604875-756b-4a94-ad77-9ec1512bdfda",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/missile_racks/behr/mrck_s05_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable",
@@ -27196,6 +27671,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameAuroraMK2_Paint_Green_Green_Red",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Aurora Mk2 Green Green Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Aurora_Mk2_Green_Green_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "6388bec4-c00e-423c-89d0-b3f099a948f7",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameAurora_Mk2_Paint_Pink_Green_Purple",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -27297,6 +27794,28 @@
     "size": 1,
     "source_id": "271d45c7-c937-40b3-9f20-51a82853b190",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameAuroraMK2_Paint_White_Blue_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Aurora Mk2 White Blue White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Aurora_Mk2_White_Blue_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "55f3f5fc-5d63-4b5e-ab67-44ca6c9d7c75",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_aurora_mk2_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -29655,6 +30174,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameCorsair_Paint_Black_White_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Corsair Black White Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Corsair_Black_White_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "11b01ae0-f77d-49b9-b758-bd58175511f6",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_corsair_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameCorsair_Paint_Green_Black",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -31039,6 +31580,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameDefender_Paint_Green_Green_Red",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Defender Green Green Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Defender_Green_Green_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "9ccfa65b-12a9-44e9-a1b5-93c470bb6e09",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameDefender_Paint_IAE2951_Blue_Black",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -31140,6 +31703,28 @@
     "size": 1,
     "source_id": "dcb3d917-4a00-4d0b-964c-86ce677008bb",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameDefender_Paint_White_Blue_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Defender White Blue White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Defender_White_Blue_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "f3d4cee8-17f6-4377-b6de-d09b78ebcc44",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_defender_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -31360,6 +31945,94 @@
     "size": 1,
     "source_id": "fdc2ae04-54e4-49ab-b5a5-656bf4be1488",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_dragonfly_yellow.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMarauder_paint_black_black_gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Drak Marauder Black Black Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_black_black_gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "06bb7e7b-17bb-4c90-a3cf-13837432ee1a",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_black_black_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMarauder_paint_blue_blue_yellow",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Drak Marauder Blue Blue Yellow Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_blue_blue_yellow",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "9d973c41-017c-41d0-87ff-5f867d29592b",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_blue_blue_yellow.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMarauder_paint_red_grey_black",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Drak Marauder Red Grey Black Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_red_grey_black",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "3b91cab5-25d9-4051-b097-2f47fdda9151",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_red_grey_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMarauder_paint_yellow_black_grey",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Drak Marauder Yellow Black Grey Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Drak_Marauder_yellow_black_grey",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "79a5896f-b692-40d9-b1b1-6613aea74cf0",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_drak_marauder_yellow_black_grey.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -32306,6 +32979,181 @@
     "size": 1,
     "source_id": "edf108d5-3c32-4774-afff-758b3b5d0cdd",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_furylx_white_blue_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameGalaxy_Paint_Black_Black_Orange",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Black Black Orange Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Black_Black_Orange",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "810e6c97-54b3-4faf-9414-938154cfe9ab",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_black_orange.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameGalaxy_Paint_Black_Red_Red",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Black Red Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Black_Red_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "1fd81aed-fcb1-4284-b11a-8798e7903e58",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_black_red_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NamePaint_Galaxy_Blue_Blue_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Blue Blue Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "44fcb35f-86d3-4895-b67f-874dc5f959cb",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NamePaint_Galaxy_Blue_Blue_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Blue Blue White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Blue_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "719392eb-30ea-4e87-b519-5eacc341cfe1",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_blue_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NamePaint_Galaxy_Blue_Orange_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Blue Orange White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_Orange_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "8b14f92c-87c0-4c1c-a647-603a79293462",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_orange_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NamePaint_Galaxy_Blue_White_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy Blue White Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Blue_White_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "0a5b5bd4-2357-493f-94b6-3548224f90d9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_blue_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_Template",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "f7522ac3-a8d7-40a6-be58-ecab7b47213d",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NamePaint_Galaxy_White_Black_Brown",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Galaxy White Black Brown Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Galaxy_White_Black_Brown",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "094584cb-0600-4176-b5b4-cab33bd2bd03",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_galaxy_white_black_brown.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -35234,6 +36082,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameHurricane_Paint_Green_Green_Red",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hurricane Green Green Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hurricane_Green_Green_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "b48dfd0d-f779-4451-b547-fd06b598275e",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameHurricane_Paint_IAE2950_Grey_Blue",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -35291,6 +36161,116 @@
     "size": 1,
     "source_id": "1227d377-defe-4168-8ccb-d74a269fcdca",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_microtech_security.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameHurricane_Paint_White_Blue_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hurricane White Blue White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hurricane_White_Blue_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "68125c18-a266-4694-928a-51770a786587",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hurricane_white_blue_white.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hyun Black Black Black Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hyun_Black_Black_Black",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "586ab8b3-755e-4731-8ea1-786683b0e167",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_black_black_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hyun Blue Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hyun_Blue_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "32b96184-09ae-4006-a3c6-fbd96663a35e",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_blue_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hyun Pink Purple Black Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hyun_Pink_Purple_Black",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "1a27497d-9437-4315-b422-637ad27e9d85",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_pink_purple_black.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Hyun White Grey Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Hyun_White_Grey_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "b9c88b3a-8ed9-47a1-b330-d32e2570d2d8",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_hyun_white_grey_gold.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -35849,6 +36829,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameIronclad_Paint_Black_White_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Ironclad Black White Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Ironclad_Black_White_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "8e0c6c26-f8fa-4c31-bdd1-1d5ee9ea3a63",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_ironclad_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameIronclad_cream_silver_silver",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -36038,6 +37040,137 @@
     "size": 1,
     "source_id": "a84e7c2d-ced5-4ea0-bbb4-0acf81b0d096",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_l22_wolf_white_grey_white_spots.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Liberator Black Black Yellow Stripe Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_Black_Black_Yellow_Stripe",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "5d022da0-bf9d-475a-8f8a-8ce065610d79",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_black_black_yellow_stripe.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Liberator Copper Copper Grey Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_Copper_Copper_Grey",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "91080094-3753-4c6d-8286-ed79d8bfe9a3",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_copper_copper_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Liberator Green Grey Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_Green_Grey_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "78f469e0-d8a8-4a52-b96c-f3c870fc7c25",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_green_grey_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_Template",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "7ad23ca3-e12f-4c19-8f05-bfda619856be",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_template.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Liberator White Black Grey Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_White_Black_Grey",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "9886957d-c996-4947-9c76-81ee400532ff",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_black_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@LOC_PLACEHOLDER",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Liberator White Red Red Wings Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Liberator_White_Red_Red_Wings",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "f4b9ad08-5df5-482b-8118-330cdf2c7f2f",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_liberator_white_red_red_wings.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -36442,6 +37575,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameM80_Paint_Black_White_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint M80 Black White Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_M80_Black_White_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "6fdfe7fe-8df4-43cc-9127-c36ba4f679a7",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_m80_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameM80_Paint_red_black_blue",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -36762,6 +37917,28 @@
     "size": 1,
     "source_id": "977be180-d7f3-4863-9d63-2abaa2092ce6",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_black_red_metal.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMeteor_Paint_Blue_Blue_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Meteor Blue Blue Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Meteor_Blue_Blue_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "7399c4f6-1e32-4aa6-a293-2afeff2bd3b9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_meteor_blue_blue_gold.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -37100,6 +38277,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameMoth_Paint_Green_Grey_Blue",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Moth Green Grey Blue Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Moth_Green_Grey_Blue",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "2eec4b38-c950-4c21-bef3-1880f7e68d18",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_green_grey_blue.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameMoth_Paint_Green_Grey_Orange",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -37135,6 +38334,50 @@
     "size": 1,
     "source_id": "816559a4-5b92-47e0-8d33-6d408c1c50e8",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_grey_grey_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMoth_Paint_Metal_Grey_Grey",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Moth Metal Grey Grey Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Moth_Metal_Grey_Grey",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "312590b3-7f58-45da-85ec-b139e1694c1f",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_metal_grey_grey.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMoth_Paint_Navy_Grey_Orange",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Moth Navy Grey Orange Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Moth_Navy_Grey_Orange",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "8d86418b-f7b9-4352-a1b0-4b6df681e3a3",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_navy_grey_orange.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -37201,6 +38444,28 @@
     "size": 1,
     "source_id": "67a22871-aa24-4a33-b59e-1b4f8cad1aa9",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_white_grey_orange.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameMoth_Paint_Yellow_Grey_Blue",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Moth Yellow Grey Blue Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Moth_Yellow_Grey_Blue",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "ffbe3ee8-a5ed-4d93-95cb-691cffaab856",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_moth_yellow_grey_blue.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -39122,6 +40387,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NamePerseus_Paint_Black_White_Gold",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Perseus Black White Gold Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Perseus_Black_White_Gold",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "78f4b805-fcc4-461b-b3ac-a8e25239c7e2",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_perseus_black_white_gold.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NamePerseus_Paint_blue_blue_black",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -40990,6 +42277,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameRaft_Paint_Green_Green_Red",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Raft Green Green Red Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_RAFT_Green_Green_Red",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "83b65e20-381d-4238-b379-5c041c71d125",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_green_green_red.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameRaft_Paint_Grey_LightGrey",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -41090,6 +42399,28 @@
     "size": 1,
     "source_id": "84c2b1ce-377e-4915-ab39-06864e0aa2bb",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_blue.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "@item_NameRaft_Paint_White_Blue_White",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Raft White Blue White Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_RAFT_White_Blue_White",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "a543834b-98c3-484d-b70b-5727b9839825",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_raft_white_blue_white.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -48386,6 +49717,28 @@
     "components": [
       {
         "count": 1,
+        "name": "@item_NameWolf_Paint_Black_Black_Red_Camo",
+        "port": null,
+        "type": "SCItemPurchasableParams"
+      }
+    ],
+    "has_components": true,
+    "manufacturer": "Paint Wolf Yellow White Chrome Logo",
+    "mass": false,
+    "name": "EntityClassDefinition.Paint_Wolf_Yellow_White_Chrome",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "056722d9-9b6f-4747-b17d-cbd7719d1217",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/paints/paint_wolf_yellow_white_chrome.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
         "name": "@item_NameX1_Paint_Black_Black_Orange",
         "port": null,
         "type": "SCItemPurchasableParams"
@@ -49722,6 +51075,20 @@
     "size": 1,
     "source_id": "a2c14324-8a9d-4330-90a6-ceafb3d882fc",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_constellation_gs.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "mass": false,
+    "name": "EntityClassDefinition.PersonalStorage_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
+    "size": 1,
+    "source_id": "d2fc7a07-173a-4865-9cc4-63e127cad482",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_galaxy.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -52743,6 +54110,19 @@
     "status_label": "Flyable"
   },
   {
+    "cargo": 17.3,
+    "manufacturer": "Anvl",
+    "mass": false,
+    "name": "EntityClassDefinition.QTNK_ANVL_Liberator",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "23d1a8ad-de94-4be0-9502-e24d81847cf0",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_anvl_liberator.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "cargo": 0.9,
     "mass": false,
     "name": "EntityClassDefinition.QTNK_ANVL_Lightning_F8",
@@ -53238,6 +54618,18 @@
   {
     "cargo": 0.9,
     "mass": false,
+    "name": "EntityClassDefinition.QTNK_DRAk_Marauder",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "9267efd3-24f4-4dc7-bcb4-e25d36ab1a99",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_drak_marauder.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 0.9,
+    "mass": false,
     "name": "EntityClassDefinition.QTNK_DRAK_Vulture",
     "record_type": "EntityClassDefinition",
     "size": 1,
@@ -53279,6 +54671,18 @@
     "size": 1,
     "source_id": "8a4b7764-22fc-49ab-b8c2-2f8001400fb9",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_espr_talon.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 5.9,
+    "mass": false,
+    "name": "EntityClassDefinition.QTNK_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 3,
+    "source_id": "2172b5da-1125-4fed-918c-0b2930bc4baa",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_gama_hyun.json",
     "status": "Flyable",
     "status_display": "Flyable",
     "status_label": "Flyable"
@@ -53968,6 +55372,19 @@
     "status_label": "Flyable"
   },
   {
+    "cargo": 20.9,
+    "manufacturer": "Rsi",
+    "mass": false,
+    "name": "EntityClassDefinition.QTNK_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "size": 3,
+    "source_id": "3f37ef4f-6f84-45f0-bd88-23a85de09351",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/fueltanks/qtnk_rsi_galaxy.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
     "cargo": 9.4,
     "mass": false,
     "name": "EntityClassDefinition.QTNK_RSI_Hermes",
@@ -54570,6 +55987,18 @@
   },
   {
     "mass": false,
+    "name": "EntityClassDefinition.Salvage_Buff_Modifier_Hyun",
+    "purchase_price": 0,
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "d15677f5-f9b9-4a79-9edd-b934a8a67011",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/salvagemodifiers/salvage_buff_modifier_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "mass": false,
     "name": "EntityClassDefinition.Salvage_Buff_Modifier_Moth",
     "purchase_price": 0,
     "record_type": "EntityClassDefinition",
@@ -54639,10 +56068,39 @@
       }
     ],
     "has_components": true,
+    "manufacturer": "True",
+    "mass": false,
+    "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
+    "rental_price": 0.0,
+    "size": 1,
+    "source_id": "d2c0df38-b1c6-4bf0-b047-00699a1813e1",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/salvage/fillerstation/salvage_fillerstation_screen_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "component_count": 1,
+    "components": [
+      {
+        "count": 1,
+        "name": "myArray",
+        "port": null,
+        "type": "UserArraysComponentParams"
+      }
+    ],
+    "has_components": true,
     "manufacturer": "Misc Env",
     "mass": false,
     "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_MISC_Fortune",
     "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
     "rental_price": 0.0,
     "size": 1,
     "source_id": "6b96e8c4-edfe-4dca-8e37-c116a42d65ab",
@@ -54666,6 +56124,9 @@
     "mass": false,
     "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_RSI_Salvation",
     "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
     "rental_price": 0.0,
     "size": 1,
     "source_id": "bbb6c055-bf2e-4a41-8fd7-20458c47269b",
@@ -54689,6 +56150,9 @@
     "mass": false,
     "name": "EntityClassDefinition.Salvage_Fillerstation_Screen_Template",
     "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
     "rental_price": 0.0,
     "size": 1,
     "source_id": "e8102cfc-2d27-4bce-b856-88edec659d74",
@@ -55156,6 +56620,29 @@
       "beam": true,
       "height": -1.0
     },
+    "manufacturer": "Gama",
+    "mass": false,
+    "name": "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_locations": [
+      "None"
+    ],
+    "size": 1,
+    "source_id": "335f3cc8-9df2-4a7f-a37f-5c47c3409ced",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_gama_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable",
+    "weapon_count": 1,
+    "weapons": [
+      "UNDEFINED"
+    ]
+  },
+  {
+    "dimensions": {
+      "beam": true,
+      "height": -1.0
+    },
     "manufacturer": "Drak",
     "mass": false,
     "name": "EntityClassDefinition.SalvageFillerStation_MISC_Fortune_Left",
@@ -55254,7 +56741,7 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 240.0,
+    "cargo": 448.0,
     "mass": false,
     "name": "EntityClassDefinition.SalvageInternalStorage_AEGS_Reclaimer",
     "record_type": "EntityClassDefinition",
@@ -55266,7 +56753,7 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 64.0,
+    "cargo": 240.0,
     "mass": false,
     "name": "EntityClassDefinition.SalvageInternalStorage_ARGO_MOTH",
     "record_type": "EntityClassDefinition",
@@ -55278,7 +56765,7 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 13.0,
+    "cargo": 16.0,
     "mass": false,
     "name": "EntityClassDefinition.SalvageInternalStorage_DRAK_Vulture",
     "record_type": "EntityClassDefinition",
@@ -55290,7 +56777,19 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 13.0,
+    "cargo": 40.0,
+    "mass": false,
+    "name": "EntityClassDefinition.SalvageInternalStorage_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "size": 1,
+    "source_id": "7731b1d3-45bf-4855-ab0e-5ad422eba249",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagemunching/salvageinternalstorage_gama_hyun.json",
+    "status": "Flyable",
+    "status_display": "Flyable",
+    "status_label": "Flyable"
+  },
+  {
+    "cargo": 14.0,
     "mass": false,
     "name": "EntityClassDefinition.SalvageInternalStorage_MISC_Fortune",
     "record_type": "EntityClassDefinition",
@@ -55302,7 +56801,7 @@
     "status_label": "Flyable"
   },
   {
-    "cargo": 6.0,
+    "cargo": 8.0,
     "mass": false,
     "name": "EntityClassDefinition.SalvageInternalStorage_RSI_Salvation",
     "record_type": "EntityClassDefinition",

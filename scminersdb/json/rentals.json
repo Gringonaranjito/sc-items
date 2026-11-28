@@ -1427,6 +1427,36 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_hurricane.json"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "WingLeft",
+      "WingRight"
+    ],
+    "source_id": "7ae0ffd5-2766-4ea8-a2d0-0fd926f2e6e9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator.json"
+  },
+  {
+    "name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator_Blade_HND",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "WingLeft",
+      "WingRight"
+    ],
+    "source_id": "cadeb778-dc87-40a2-9f92-c90c8f166dc9",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator_blade_hnd.json"
+  },
+  {
+    "name": "EntityClassDefinition.Controller_Flight_ANVL_Liberator_Blade_SPD",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "WingLeft",
+      "WingRight"
+    ],
+    "source_id": "b71205f0-d335-4358-b910-533e378201c6",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_anvl_liberator_blade_spd.json"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_ANVL_Lightning_F8",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -2155,6 +2185,18 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_ironclad_assault.json"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_DRAK_Marauder",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "Wing_Left",
+      "Wing_Right",
+      "tailFlap_left",
+      "tailFlap_right"
+    ],
+    "source_id": "2abc38ed-3985-42fb-81ee-012a67e7fcc8",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_drak_marauder.json"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_DRAK_Pitbull",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -2218,6 +2260,17 @@
     ],
     "source_id": "6c5e6aae-0357-42ae-95d2-027609962ead",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_espr_talon_shrike.json"
+  },
+  {
+    "name": "EntityClassDefinition.Controller_Flight_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "WingLeft",
+      "WingRight",
+      "Tail"
+    ],
+    "source_id": "a5d2ffa6-f49b-46fc-9912-68f47b8331ca",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_gama_hyun.json"
   },
   {
     "name": "EntityClassDefinition.Controller_Flight_GAMA_Railen",
@@ -3192,6 +3245,18 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_constellation_taurus_gs_blade_spd.json"
   },
   {
+    "name": "EntityClassDefinition.Controller_Flight_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "Wing_Left_Geo",
+      "Wing_Right_Geo",
+      "Tail_Fin_Left_Lower",
+      "Tail_Fin_Right_Lower"
+    ],
+    "source_id": "9faef5f2-2193-4f83-bf4a-fb9f4d244383",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/controller/controller_flight_rsi_galaxy.json"
+  },
+  {
     "name": "EntityClassDefinition.Controller_Flight_RSI_Hermes",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -3457,6 +3522,24 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/dashboard/argo_mole_dashboard_pilot.json"
   },
   {
+    "name": "EntityClassDefinition.DRAK_Golem_OX_SCItem_Dashboard_Pilot",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "cfae056c-8bcb-47ea-a176-b564ea42466b",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/dashboard/drak_golem_ox_scitem_dashboard_pilot.json"
+  },
+  {
+    "name": "EntityClassDefinition.DRAK_Golem_SCItem_Dashboard_Pilot",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "673e62f2-3283-4515-af9a-28d185bcb4fa",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/dashboard/drak_golem_scitem_dashboard_pilot.json"
+  },
+  {
     "name": "EntityClassDefinition.ESPR_Prowler_Dashboard_Pilot",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -3464,6 +3547,15 @@
     ],
     "source_id": "7dd89bc1-cdc7-492c-be62-fe3c9b07273f",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/dashboard/espr_prowler_dashboard_pilot.json"
+  },
+  {
+    "name": "EntityClassDefinition.ESPR_Prowler_Utility_Dashboard_Pilot",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "dd515882-fba3-42ba-ae42-253d9668a63c",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/dashboard/espr_prowler_utility_dashboard_pilot.json"
   },
   {
     "name": "EntityClassDefinition.ARGO_CSV_Cargo_Rack",
@@ -3961,6 +4053,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_constellation_gs.json"
   },
   {
+    "name": "EntityClassDefinition.PersonalStorage_RSI_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "d2fc7a07-173a-4865-9cc4-63e127cad482",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/personalstorage/personalstorage_rsi_galaxy.json"
+  },
+  {
     "name": "EntityClassDefinition.PersonalStorage_RSI_Lynx_Left",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -4375,6 +4476,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_drak_vulture.json"
   },
   {
+    "name": "EntityClassDefinition.SalvageFillerStation_GAMA_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "335f3cc8-9df2-4a7f-a37f-5c47c3409ced",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/salvagefillerstation/salvagefillerstation_gama_hyun.json"
+  },
+  {
     "name": "EntityClassDefinition.SalvageFillerStation_MISC_Fortune_Left",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -4760,6 +4870,15 @@
     ],
     "source_id": "75e1779a-b257-435a-8e0f-191614f5c5d7",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/seat/espr_talon_pilot_seat.json"
+  },
+  {
+    "name": "EntityClassDefinition.GAMA_Hyun_Pilot_Seat",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "8ea0794a-b772-4a54-bbde-9b6c29ea1a77",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/seat/gama_hyun_pilot_seat.json"
   },
   {
     "name": "EntityClassDefinition.GAMA_Railen_SeatDash_CoPilot",
@@ -5548,6 +5667,15 @@
     ],
     "source_id": "67f4791c-2164-4415-9a1b-1a37ac497f59",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/turret/anvl_hurricane_scitem_turret.json"
+  },
+  {
+    "name": "EntityClassDefinition.ANVL_Liberator_Turret_Top",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "e5fecbc2-cbee-4c6e-b2d9-e288bcbcbc44",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/turret/anvl_liberator_turret_top.json"
   },
   {
     "name": "EntityClassDefinition.ANVL_Paladin_SCItem_Remote_Turret_Large",
@@ -6412,6 +6540,19 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/engineering/softlock_engineeringscreen_freelancer.json"
   },
   {
+    "name": "EntityClassDefinition.SoftLock_EngineeringScreen_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "shop_names": [
+      "_PointsTo_:ptr:3",
+      "_PointsTo_:ptr:4"
+    ],
+    "source_id": "f6939fcf-c6af-4999-9ae9-6f2647370102",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/engineering/softlock_engineeringscreen_galaxy.json"
+  },
+  {
     "name": "EntityClassDefinition.SoftLock_EngineeringScreen_Grin_MTC",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -6436,6 +6577,19 @@
     ],
     "source_id": "39629718-0171-4db4-a729-dfbd10d6b654",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/engineering/softlock_engineeringscreen_hammerhead_gs.json"
+  },
+  {
+    "name": "EntityClassDefinition.SoftLock_EngineeringScreen_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "shop_names": [
+      "_PointsTo_:ptr:3",
+      "_PointsTo_:ptr:4"
+    ],
+    "source_id": "786411cc-87bb-4732-83cf-80605804c999",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/ships/utility/engineering/softlock_engineeringscreen_hyun.json"
   },
   {
     "name": "EntityClassDefinition.SoftLock_EngineeringScreen_PolarisScaled",
@@ -7742,6 +7896,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/storage/weaponpersonal/weapon_rack_drak_herald.json"
   },
   {
+    "name": "EntityClassDefinition.Weapon_Rack_Drak_marauder",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "13a1f8c2-788c-4644-b419-543c465d3707",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/storage/weaponpersonal/weapon_rack_drak_marauder.json"
+  },
+  {
     "name": "EntityClassDefinition.Weapon_Rack_ESPR_Talon",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -7749,6 +7912,15 @@
     ],
     "source_id": "f39883dd-b6c8-4219-9053-650f3dc81c51",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/storage/weaponpersonal/weapon_rack_espr_talon.json"
+  },
+  {
+    "name": "EntityClassDefinition.Weapon_Rack_Gama_Hyun",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "5a7deb51-9f84-42c2-931d-dfc3f300f113",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/storage/weaponpersonal/weapon_rack_gama_hyun.json"
   },
   {
     "name": "EntityClassDefinition.Weapon_Rack_Gama_Railen",
@@ -8311,6 +8483,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_drak_clipper.json"
   },
   {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Galaxy_Tier_1",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "6fcbe8f6-f825-458c-9a64-9f7359b58bf2",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_galaxy_tier_1.json"
+  },
+  {
     "name": "EntityClassDefinition.Bed_Single_Medical_Generic_Template",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -8536,6 +8717,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t1_template.json"
   },
   {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_Canister_T1_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "f2d2c5d3-cb4d-4aa4-bf2b-7a9a1e6b4a3f",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t1_vehicle_template.json"
+  },
+  {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_Canister_T2_Template",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -8543,6 +8733,15 @@
     ],
     "source_id": "d1220460-907c-4d41-a8b0-44b4bd76caeb",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t2_template.json"
+  },
+  {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_Canister_T2_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "d6ea3aff-7f82-4db1-8954-e5857265980e",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t2_vehicle_template.json"
   },
   {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_Canister_T3_Template",
@@ -8554,6 +8753,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t3_template.json"
   },
   {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_Canister_T3_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "9d92e631-d5ee-4dd8-9e62-cc6ae34c3352",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_canister_t3_vehicle_template.json"
+  },
+  {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T1_Template",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -8561,6 +8769,15 @@
     ],
     "source_id": "786697e1-12d3-4d71-a963-0df9577e3fe9",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t1_template.json"
+  },
+  {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T1_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "e28d7217-a5e6-43b7-bd6c-1ae604d39e89",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t1_vehicle_template.json"
   },
   {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T2_Apollo",
@@ -8572,6 +8789,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t2_apollo.json"
   },
   {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T2_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "d1a487bf-5790-418d-ac14-746ce5eed6fc",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t2_galaxy.json"
+  },
+  {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T2_Template",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -8579,6 +8805,15 @@
     ],
     "source_id": "7898a081-db15-4a2c-8cb0-2c3054ca320a",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t2_template.json"
+  },
+  {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T2_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "9b26c070-00b5-4ea9-98b4-24c114fb8bc1",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t2_vehicle_template.json"
   },
   {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T3_Apollo",
@@ -8590,6 +8825,15 @@
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t3_apollo.json"
   },
   {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T3_Galaxy",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "b54bd5b4-564f-4ea4-88ed-37bb5c62d732",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t3_galaxy.json"
+  },
+  {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T3_Template",
     "record_type": "EntityClassDefinition",
     "rental_names": [
@@ -8597,6 +8841,15 @@
     ],
     "source_id": "63ba4c4e-abf1-4a41-b906-7a6ccde61b78",
     "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t3_template.json"
+  },
+  {
+    "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_T3_Vehicle_Template",
+    "record_type": "EntityClassDefinition",
+    "rental_names": [
+      "None"
+    ],
+    "source_id": "512a9eda-6454-4355-a788-2127fba18324",
+    "source_path": "starbreaker/libs/foundry/records/entities/scitem/usables/bed_single_medical_ship_nocanister_t3_vehicle_template.json"
   },
   {
     "name": "EntityClassDefinition.Bed_Single_Medical_Ship_NoCanister_Template",
